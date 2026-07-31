@@ -24,6 +24,8 @@
 <meta property="og:url" content="https://www.laltravolta.it/">
 <meta property="og:locale" content="it_IT">
 <meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://www.laltravolta.it/assets/og-cover.jpg">
 <meta name="twitter:image:alt" content="L'altra Volta · casa vacanze nel Salento: soggiorno con volta a stella in pietra">
@@ -199,6 +201,10 @@
   .av-skip{position:absolute;left:8px;top:-64px;z-index:100001;background:#2A2417;color:#F5EEE0;padding:10px 16px;border-radius:2px;text-decoration:none;transition:top .2s ease}
   .av-skip:focus{top:8px}
   .av-langbtn{appearance:none;-webkit-appearance:none;background:none;border:0;margin:0;padding:8px 6px;font:inherit;letter-spacing:.10em;line-height:1;cursor:pointer;display:inline-flex;align-items:center;min-height:40px}
+  #av-lang-btn:hover{border-color:rgba(42,36,23,.4)}
+  .av-lang-opt{display:block;width:100%;padding:9px 12px;border:0;background:none;font:inherit;font-size:13px;color:#2A2417;text-align:left;cursor:pointer;border-radius:2px}
+  .av-lang-opt:hover,.av-lang-opt:focus-visible{background:#F5EEE0}
+  .av-lang-opt[aria-current="true"]{color:#6E6132;font-weight:500}
   .av-faq-q{appearance:none;-webkit-appearance:none;background:none;border:0;width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 4px;cursor:pointer;text-align:left;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:18px;color:#2A2417}
   .av-faq-plus{font-size:22px;color:#6E6132;line-height:1;transition:transform .3s ease}
   /* === Barra contatti rapidi (solo mobile) === */
@@ -253,10 +259,18 @@
       <a href="#casa" data-i18n="navHome">La casa</a><a href="#volta" data-i18n="navVolta">La Volta</a><a href="#galleria" data-i18n="navGallery">Galleria</a><a href="#dintorni" data-i18n="navAround">Dintorni</a><a href="#guide" data-i18n="navGuide">Guide</a><a href="#contatti" data-i18n="navContact">Contatti</a>
     </div>
     <div style="display:flex;align-items:center;gap:20px">
-      <div class="av-lang" style="display:flex;align-items:center;gap:7px;font-size:12px;letter-spacing:.10em">
-        <button type="button" class="av-langbtn" id="lang-it" onclick="AV.setLang('it')" aria-label="Italiano" aria-pressed="true">IT</button>
-        <span aria-hidden="true" style="opacity:.4">/</span>
-        <button type="button" class="av-langbtn" id="lang-en" onclick="AV.setLang('en')" aria-label="English" aria-pressed="false">EN</button>
+      <div class="av-lang" id="av-lang" style="position:relative">
+        <button type="button" id="av-lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="av-lang-menu" aria-label="Lingua" style="appearance:none;-webkit-appearance:none;background:none;border:1px solid rgba(42,36,23,.20);border-radius:2px;padding:8px 10px;display:flex;align-items:center;gap:6px;font:inherit;font-size:12px;letter-spacing:.10em;color:#4c4636;cursor:pointer;min-height:40px">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.2 2.4 3.5 5.6 3.5 9s-1.3 6.6-3.5 9c-2.2-2.4-3.5-5.6-3.5-9S9.8 5.4 12 3Z"/></svg>
+          <span id="av-lang-current">IT</span>
+          <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true" style="margin-left:1px"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div id="av-lang-menu" role="menu" aria-label="Scegli la lingua" hidden style="position:absolute;top:calc(100% + 8px);right:0;min-width:150px;background:#fff;border:1px solid rgba(42,36,23,.14);border-radius:3px;box-shadow:0 14px 32px rgba(42,36,23,.16);padding:6px;z-index:60">
+          <button type="button" class="av-lang-opt" role="menuitem" data-lang="it" onclick="AV.setLang('it')">Italiano</button>
+          <button type="button" class="av-lang-opt" role="menuitem" data-lang="en" onclick="AV.setLang('en')">English</button>
+          <button type="button" class="av-lang-opt" role="menuitem" data-lang="de" onclick="AV.setLang('de')">Deutsch</button>
+          <button type="button" class="av-lang-opt" role="menuitem" data-lang="fr" onclick="AV.setLang('fr')">Français</button>
+        </div>
       </div>
       <a href="https://wa.me/393280522050" target="_blank" rel="noopener" class="av-cta" data-i18n="book" style="text-decoration:none;background:#8A7A3F;color:#F5EEE0;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;padding:12px 22px;border-radius:1px">Prenota</a>
     </div>
@@ -375,32 +389,32 @@
     <h2 data-i18n="guideTitle" style="margin:0 auto;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:42px;line-height:1.1;color:#2A2417">Scopri il Salento</h2>
     <p data-i18n="guideSub" style="margin:20px auto 46px;max-width:560px;font-size:16px;line-height:1.7;color:#6E6552;font-weight:300">Consigli pratici per goderti la vacanza: il mare, le attrazioni per le famiglie, la cucina e i tesori del Salento a portata di mano.</p>
     <div class="av-grid3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1120px;margin:0 auto 32px;text-align:left">
-      <a class="av-cta" href="/guide/adriatico-o-ionio-salento/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
+      <a class="av-cta" data-guide-slug="adriatico-o-ionio-salento" href="/guide/adriatico-o-ionio-salento/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
         <h3 data-i18n="g1t" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:22px;margin:0 0 7px;color:#2A2417">Adriatico o Ionio?</h3>
         <p data-i18n="g1d" style="margin:0;font-size:14.5px;line-height:1.6;color:#6E6552;font-weight:300">Da noi non devi scegliere: due mari a 13 e 35 minuti, uno per ogni vento.</p>
       </a>
-      <a class="av-cta" href="/guide/spiagge-vicino-san-pietro-vernotico/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
+      <a class="av-cta" data-guide-slug="spiagge-vicino-san-pietro-vernotico" href="/guide/spiagge-vicino-san-pietro-vernotico/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
         <h3 data-i18n="g2t" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:22px;margin:0 0 7px;color:#2A2417">Le spiagge più vicine</h3>
         <p data-i18n="g2d" style="margin:0;font-size:14.5px;line-height:1.6;color:#6E6552;font-weight:300">Campo di Mare, Torre San Gennaro, Porto Cesareo: il mare a pochi minuti.</p>
       </a>
-      <a class="av-cta" href="/guide/salento-con-bambini/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
+      <a class="av-cta" data-guide-slug="salento-con-bambini" href="/guide/salento-con-bambini/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
         <h3 data-i18n="g3t" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:22px;margin:0 0 7px;color:#2A2417">Salento con bambini</h3>
         <p data-i18n="g3d" style="margin:0;font-size:14.5px;line-height:1.6;color:#6E6552;font-weight:300">Spiagge dai fondali bassi, Carrisiland a 5 minuti e una casa con giardino.</p>
       </a>
-      <a class="av-cta" href="/guide/dormire-vicino-carrisiland/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
+      <a class="av-cta" data-guide-slug="dormire-vicino-carrisiland" href="/guide/dormire-vicino-carrisiland/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
         <h3 data-i18n="g4t" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:22px;margin:0 0 7px;color:#2A2417">Dormire vicino a Carrisiland</h3>
         <p data-i18n="g4d" style="margin:0;font-size:14.5px;line-height:1.6;color:#6E6552;font-weight:300">Il parco acquatico a ~5 minuti: come arrivare, orari e info per le famiglie.</p>
       </a>
-      <a class="av-cta" href="/guide/cosa-vedere-dintorni-san-pietro-vernotico/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
+      <a class="av-cta" data-guide-slug="cosa-vedere-dintorni-san-pietro-vernotico" href="/guide/cosa-vedere-dintorni-san-pietro-vernotico/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
         <h3 data-i18n="g5t" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:22px;margin:0 0 7px;color:#2A2417">Cosa vedere nei dintorni</h3>
         <p data-i18n="g5d" style="margin:0;font-size:14.5px;line-height:1.6;color:#6E6552;font-weight:300">Lecce a ~20 minuti, Ostuni, Otranto, Gallipoli: le mete d'arte del Salento.</p>
       </a>
-      <a class="av-cta" href="/guide/cosa-mangiare-salento/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
+      <a class="av-cta" data-guide-slug="cosa-mangiare-salento" href="/guide/cosa-mangiare-salento/" style="display:block;text-decoration:none;background:#fff;border:1px solid rgba(42,36,23,.12);border-radius:4px;padding:26px;color:inherit">
         <h3 data-i18n="g6t" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:22px;margin:0 0 7px;color:#2A2417">Cosa mangiare in Salento</h3>
         <p data-i18n="g6d" style="margin:0;font-size:14.5px;line-height:1.6;color:#6E6552;font-weight:300">Pasticciotto, rustico, orecchiette e i vini del Salento: la Puglia vera a tavola.</p>
       </a>
     </div>
-    <a href="/guide/" data-i18n="guideAll" style="font-size:13px;letter-spacing:.06em;color:#8A7A3F;text-decoration:none;border-bottom:1px solid rgba(138,122,63,.4);padding-bottom:3px">Vedi tutte le guide &rarr;</a>
+    <a href="/guide/" data-guide-hub="1" data-i18n="guideAll" style="font-size:13px;letter-spacing:.06em;color:#8A7A3F;text-decoration:none;border-bottom:1px solid rgba(138,122,63,.4);padding-bottom:3px">Vedi tutte le guide &rarr;</a>
   </div>
 
   <!-- RECENSIONI -->
@@ -561,6 +575,74 @@ const AV = (function () {
       skipLink:'Skip to content', navAria:'Main navigation',
       mapTitle:'Map — Via Palma 22, San Pietro Vernotico (Salento)',
       waText:'Hi! I\'d like info about L\'altra Volta (availability and rates).'
+    },
+    de: {
+      navHome:'Haus', navVolta:'Gewölbe', navGallery:'Galerie', navAround:'Umgebung', navGuide:'Guides', navContact:'Kontakt',
+      book:'Buchen', bookLong:'Aufenthalt buchen', discover:'Haus entdecken',
+      heroEyebrow:'Ferienhaus · San Pietro Vernotico',
+      heroTitle:'Unter einem Sterngewölbe, Ihr Salento.',
+      heroSub:'Eine gemütliche Wohnung im Zentrum von San Pietro Vernotico, nur wenige Minuten vom Meer und den schönsten Stränden des Salento entfernt.',
+      heroMeta:'4 Schlafplätze · Garten · 5 Min. zum Bahnhof',
+      nameLabel:'Der Name', nameTitle:'Warum „L’altra Volta“.',
+      nameBody:'Der Name entspringt seinem authentischsten Merkmal: einem wunderschönen steinernen Sterngewölbe, das die Decke des Wohnzimmers ziert — ein Wahrzeichen salentinischer Baukunst. „Volta“ bedeutet auf Italienisch sowohl Gewölbe als auch „Mal“: eine Einladung, ein anderes Mal an einen Ort zurückzukehren, der sich wie zu Hause anfühlt.',
+      homeLabel:'Das Haus', homeTitle:'Jeder Komfort, bis ins kleinste Detail.',
+      homeIntro:'Ein geräumiges Wohnzimmer unter dem Sterngewölbe, eine voll ausgestattete Küche, ein komfortables Schlafzimmer, Waschküche, Bad und ein hübscher Garten zum Entspannen.',
+      am1:'Geräumiges Wohnzimmer mit Sterngewölbe', am2:'Voll ausgestattete Küche', am3:'Doppelzimmer · 4 Schlafplätze', am4:'Eigene Waschküche', am5:'Bad und WC', am6:'Garten und privater Innenhof',
+      galleryLabel:'Galerie', galleryTitle:'Gepflegte Räume, mediterranes Licht.', gallerySub:'Werfen Sie einen Blick in die Räume des Hauses.',
+      locLabel:'Lage', locTitle:'Zwischen Ort, Meer und Natur.',
+      locIntro:'Eine zentrale Lage im Salento, mit zwei Meeren in Reichweite: die Adria in ca. 13 Minuten (Campo di Mare, Torre San Gennaro) und das Ionische Meer mit den weißen Stränden von Porto Cesareo in ca. 35. Nur wenige Minuten entfernt: Carrisiland und der Flughafen Brindisi, und das barocke Lecce in ca. 20 Minuten. Das echte Apulien, abseits der Touristenrouten, aber mit allem in der Nähe.',
+      reviewsLabel:'Das sagen unsere Gäste', reviewsTitle:'Zufriedene Gäste.',
+      faqLabel:'Gut zu wissen', faqTitle:'Häufige Fragen.',
+      bookTitle:'Buchen Sie Ihren Aufenthalt.', bookSub:'Schreiben Sie uns auf WhatsApp oder rufen Sie an: wir antworten schnell.',
+      addr:'San Pietro Vernotico (BR) · Apulien',
+      reachWa:'Auf WhatsApp schreiben', reachCall:'Anrufen',
+      rights:'Alle Rechte vorbehalten',
+      guideLabel:'Guides', guideTitle:'Entdecken Sie das Salento',
+      guideSub:'Praktische Tipps für Ihren Urlaub: das Meer, Ausflüge für Familien, die Küche und die Schätze des Salento in greifbarer Nähe.',
+      g1t:'Adria oder Ionisches Meer?', g1d:'Bei uns müssen Sie sich nicht entscheiden: zwei Meere in 13 und 35 Minuten, für jeden Wind das passende.',
+      g2t:'Die nächstgelegenen Strände', g2d:'Campo di Mare, Torre San Gennaro, Porto Cesareo: das Meer nur wenige Minuten entfernt.',
+      g3t:'Salento mit Kindern', g3d:'Strände mit flachem Wasser, Carrisiland in 5 Minuten und ein Haus mit Garten.',
+      g4t:'Übernachten bei Carrisiland', g4d:'Der Wasserpark in ca. 5 Minuten: Anfahrt, Öffnungszeiten und Infos für Familien.',
+      g5t:'Sehenswertes in der Umgebung', g5d:'Lecce in ca. 20 Minuten, Ostuni, Otranto, Gallipoli: die Kunststädte des Salento.',
+      g6t:'Was man im Salento isst', g6d:'Pasticciotto, Rustico, Orecchiette und die Weine des Salento: das echte Apulien bei Tisch.',
+      guideAll:'Alle Guides ansehen →',
+      skipLink:'Zum Inhalt springen', navAria:'Hauptnavigation',
+      mapTitle:'Karte — Via Palma 22, San Pietro Vernotico (Salento)',
+      waText:'Hallo! Ich hätte gerne Informationen zu L\'altra Volta (Verfügbarkeit und Preise).'
+    },
+    fr: {
+      navHome:'La maison', navVolta:'La Voûte', navGallery:'Galerie', navAround:'Alentours', navGuide:'Guides', navContact:'Contact',
+      book:'Réserver', bookLong:'Réserver votre séjour', discover:'Découvrir la maison',
+      heroEyebrow:'Maison de vacances · San Pietro Vernotico',
+      heroTitle:'Sous une voûte étoilée, votre Salento.',
+      heroSub:'Un appartement accueillant au centre de San Pietro Vernotico, à quelques minutes de la mer et des plus belles plages du Salento.',
+      heroMeta:'4 couchages · Jardin · 5 min de la gare',
+      nameLabel:'Le nom', nameTitle:'Pourquoi « L’altra Volta ».',
+      nameBody:'Le nom vient de son élément le plus authentique : une magnifique voûte étoilée en pierre qui dessine le plafond du salon, signature du savoir-faire salentin. « Volta » signifie à la fois voûte et « fois » en italien : une invitation à revenir, une autre fois, dans un lieu qui a le goût de la maison.',
+      homeLabel:'La maison', homeTitle:'Tout le confort, dans les moindres détails.',
+      homeIntro:'Un vaste salon sous la voûte étoilée, une cuisine entièrement équipée, une chambre confortable, buanderie, salle de bain et un joli jardin où se détendre.',
+      am1:'Vaste salon avec voûte étoilée', am2:'Cuisine entièrement équipée', am3:'Chambre double · 4 couchages', am4:'Buanderie dédiée', am5:'Salle de bain et WC', am6:'Jardin et cour privée',
+      galleryLabel:'Galerie', galleryTitle:'Des espaces soignés, une lumière méditerranéenne.', gallerySub:'Découvrez les espaces de la maison.',
+      locLabel:'Emplacement', locTitle:'Entre centre, mer et nature.',
+      locIntro:'Une position centrale dans le Salento, avec deux mers à portée de main : l\'Adriatique à ~13 minutes (Campo di Mare, Torre San Gennaro) et la mer Ionienne, avec les plages blanches de Porto Cesareo, à ~35. À quelques minutes, Carrisiland et l\'aéroport de Brindisi, et Lecce baroque à ~20 minutes. Les Pouilles authentiques, loin des sentiers touristiques mais avec tout à proximité.',
+      reviewsLabel:'Ils en parlent', reviewsTitle:'Des hôtes heureux.',
+      faqLabel:'Bon à savoir', faqTitle:'Questions fréquentes.',
+      bookTitle:'Réservez votre séjour.', bookSub:'Écrivez-nous sur WhatsApp ou appelez-nous : nous répondons rapidement.',
+      addr:'San Pietro Vernotico (BR) · Pouilles',
+      reachWa:'Écrire sur WhatsApp', reachCall:'Appeler',
+      rights:'Tous droits réservés',
+      guideLabel:'Guides', guideTitle:'Découvrir le Salento',
+      guideSub:'Des conseils pratiques pour profiter de votre séjour : la mer, les attractions en famille, la cuisine et les trésors du Salento à portée de main.',
+      g1t:'Adriatique ou mer Ionienne ?', g1d:'Avec nous, pas besoin de choisir : deux mers à 13 et 35 minutes, une pour chaque vent.',
+      g2t:'Les plages les plus proches', g2d:'Campo di Mare, Torre San Gennaro, Porto Cesareo : la mer à quelques minutes.',
+      g3t:'Le Salento en famille', g3d:'Plages peu profondes, Carrisiland à 5 minutes et une maison avec jardin.',
+      g4t:'Dormir près de Carrisiland', g4d:'Le parc aquatique à ~5 minutes : comment y aller, horaires et infos pour les familles.',
+      g5t:'Que voir aux alentours', g5d:'Lecce à ~20 minutes, Ostuni, Otrante, Gallipoli : les villes d\'art du Salento.',
+      g6t:'Que manger dans le Salento', g6d:'Pasticciotto, rustico, orecchiette et les vins du Salento : les vraies Pouilles à table.',
+      guideAll:'Voir tous les guides →',
+      skipLink:'Aller au contenu', navAria:'Navigation principale',
+      mapTitle:'Carte — Via Palma 22, San Pietro Vernotico (Salento)',
+      waText:'Bonjour ! Je voudrais des informations sur L\'altra Volta (disponibilité et tarifs).'
     }
   };
 
@@ -586,6 +668,28 @@ const AV = (function () {
       { place:'Otranto', dist:'~55 min' },
       { place:'Gallipoli', dist:'~50 min' },
       { place:'Ostuni · the White Town', dist:'~50 min' }
+    ],
+    de: [
+      { place:'Adria · Campo di Mare / Torre San Gennaro', dist:'~13 Min.' },
+      { place:'Ionisches Meer · Porto Cesareo', dist:'~35 Min.' },
+      { place:'Carrisiland · Wasserpark', dist:'~5 Min.' },
+      { place:'Flughafen Brindisi', dist:'~25 Min.' },
+      { place:'Lecce · das Barock', dist:'~20 Min.' },
+      { place:'Bahnhof · im Ort', dist:'zu Fuß' },
+      { place:'Otranto', dist:'~55 Min.' },
+      { place:'Gallipoli', dist:'~50 Min.' },
+      { place:'Ostuni · die Weiße Stadt', dist:'~50 Min.' }
+    ],
+    fr: [
+      { place:'Mer Adriatique · Campo di Mare / Torre San Gennaro', dist:'~13 min' },
+      { place:'Mer Ionienne · Porto Cesareo', dist:'~35 min' },
+      { place:'Carrisiland · parc aquatique', dist:'~5 min' },
+      { place:'Aéroport de Brindisi', dist:'~25 min' },
+      { place:'Lecce · la ville baroque', dist:'~20 min' },
+      { place:'Gare · dans le village', dist:'à pied' },
+      { place:'Otrante', dist:'~55 min' },
+      { place:'Gallipoli', dist:'~50 min' },
+      { place:'Ostuni · la Ville Blanche', dist:'~50 min' }
     ]
   };
 
@@ -599,6 +703,16 @@ const AV = (function () {
       { quote:'A beautiful home, cared for in every detail. The stone vault is stunning and the location is so convenient.', who:'Giulia · Bologna' },
       { quote:'Impeccable welcome and spotlessly clean. The perfect base for Salento’s beaches.', who:'Marco · Milan' },
       { quote:'We felt at home straight away. We’ll definitely be back another time!', who:'Sara & Luca · Turin' }
+    ],
+    de: [
+      { quote:'Ein wunderschönes Haus, bis ins kleinste Detail gepflegt. Das Steingewölbe ist spektakulär und die Lage sehr bequem.', who:'Giulia · Bologna' },
+      { quote:'Herzlicher Empfang und alles blitzsauber. Der perfekte Ausgangspunkt für die Strände des Salento.', who:'Marco · Mailand' },
+      { quote:'Wir haben uns sofort wie zu Hause gefühlt. Wir kommen ganz sicher wieder!', who:'Sara & Luca · Turin' }
+    ],
+    fr: [
+      { quote:'Une très belle maison, soignée dans les moindres détails. La voûte en pierre est splendide et l\'emplacement très pratique.', who:'Giulia · Bologne' },
+      { quote:'Accueil impeccable et tout est immaculé. Le point de départ parfait pour les plages du Salento.', who:'Marco · Milan' },
+      { quote:'Nous nous sommes tout de suite sentis chez nous. Nous reviendrons certainement une autre fois !', who:'Sara & Luca · Turin' }
     ]
   };
 
@@ -622,10 +736,29 @@ const AV = (function () {
       { q:'Is there air conditioning, Wi-Fi and parking?', a:'Yes: air conditioning, free Wi-Fi throughout the home, and free street parking nearby in the town centre.' },
       { q:'How do I get there?', a:'Just 5 minutes from San Pietro Vernotico station and easy by car. We send detailed directions after booking.' },
       { q:'How can I book?', a:'The fastest way is WhatsApp or a phone call. We confirm availability and dates right away.' }
+    ],
+    de: [
+      { q:'Check-in- und Check-out-Zeiten?', a:'Check-in ab 15:00 Uhr, Check-out bis 10:30 Uhr. Flexible Zeiten auf Anfrage — sagen Sie uns einfach Bescheid.' },
+      { q:'Sind Haustiere erlaubt?', a:'Ja, kleine Haustiere sind gegen einen Tagesaufpreis willkommen. Schreiben Sie uns für Details auf WhatsApp.' },
+      { q:'Wie viele Gäste kann das Haus aufnehmen?', a:'Das Haus bietet 4 Schlafplätze, mit Doppelzimmer und zusätzlichen Betten.' },
+      { q:'Wie weit ist es zum Meer?', a:'Die Adria (Campo di Mare, Torre San Gennaro) ist etwa 13 Autominuten entfernt; die weißen Strände des Ionischen Meeres (Porto Cesareo) etwa 35 Minuten.' },
+      { q:'Wie weit ist es zum Wasserpark Carrisiland?', a:'Carrisiland, der Wasser- und Themenpark in Cellino San Marco, ist nur 5 Autominuten entfernt — eine der nächstgelegenen Unterkünfte, ideal für einen Familientag im Park.' },
+      { q:'Gibt es Klimaanlage, WLAN und Parkplatz?', a:'Ja: Klimaanlage, kostenloses WLAN im ganzen Haus und freies Parken in der Nähe, im Ortszentrum.' },
+      { q:'Wie kommt man dorthin?', a:'Nur 5 Minuten vom Bahnhof San Pietro Vernotico entfernt und auch mit dem Auto bequem erreichbar. Wir senden nach der Buchung eine detaillierte Anfahrtsbeschreibung.' },
+      { q:'Wie kann ich buchen?', a:'Am schnellsten geht es über WhatsApp oder einen Anruf. Wir bestätigen Verfügbarkeit und Termine sofort.' }
+    ],
+    fr: [
+      { q:'Heures d\'arrivée et de départ ?', a:'Arrivée à partir de 15h00, départ avant 10h30. Horaires flexibles sur demande — il suffit de nous le signaler.' },
+      { q:'Les animaux sont-ils admis ?', a:'Oui, les petits animaux sont admis moyennant un supplément journalier. Écrivez-nous sur WhatsApp pour les détails.' },
+      { q:'Combien de personnes la maison peut-elle accueillir ?', a:'La maison dispose de 4 couchages, avec une chambre double et des lits d\'appoint.' },
+      { q:'À quelle distance est la mer ?', a:'L\'Adriatique (Campo di Mare, Torre San Gennaro) est à environ 13 minutes en voiture ; les plages blanches de la mer Ionienne (Porto Cesareo) à environ 35 minutes.' },
+      { q:'À quelle distance est Carrisiland, le parc aquatique ?', a:'Carrisiland, le parc aquatique et à thème de Cellino San Marco, est à seulement 5 minutes en voiture : nous sommes parmi les hébergements les plus proches, idéal pour une journée en famille au parc.' },
+      { q:'Y a-t-il la climatisation, le Wi-Fi et un parking ?', a:'Oui : climatisation, Wi-Fi gratuit dans toute la maison et parking gratuit à proximité, dans le centre du village.' },
+      { q:'Comment s\'y rendre ?', a:'À seulement 5 minutes de la gare de San Pietro Vernotico et facile d\'accès en voiture. Nous envoyons un itinéraire détaillé après la réservation.' },
+      { q:'Comment puis-je réserver ?', a:'Le plus rapide est WhatsApp ou un appel téléphonique. Nous confirmons immédiatement la disponibilité et les dates.' }
     ]
   };
 
-  const ACCENT = '#6E6132', SOFT = '#857c63';
   let lang = 'it';
   let openFaq = 0;
 
@@ -642,13 +775,20 @@ const AV = (function () {
     if (mainNav && t.navAria) mainNav.setAttribute('aria-label', t.navAria);
     const mapIf = document.querySelector('#dintorni iframe');
     if (mapIf && t.mapTitle) mapIf.setAttribute('title', t.mapTitle);
-    const itB = document.getElementById('lang-it'), enB = document.getElementById('lang-en');
-    itB.style.color = (lang === 'en') ? SOFT : ACCENT; enB.style.color = (lang === 'en') ? ACCENT : SOFT;
-    itB.setAttribute('aria-pressed', lang === 'it'); enB.setAttribute('aria-pressed', lang === 'en');
+    const trigger = document.getElementById('av-lang-current');
+    if (trigger) trigger.textContent = lang.toUpperCase();
+    document.querySelectorAll('.av-lang-opt').forEach(btn => {
+      if (btn.getAttribute('data-lang') === lang) btn.setAttribute('aria-current', 'true');
+      else btn.removeAttribute('aria-current');
+    });
     if (t.waText) {
       const wa = 'https://wa.me/393280522050?text=' + encodeURIComponent(t.waText);
       document.querySelectorAll('a[href^="https://wa.me/393280522050"]').forEach(a => { a.href = wa; });
     }
+    const guidePrefix = (lang === 'de' || lang === 'fr') ? '/' + lang : '';
+    document.querySelectorAll('[data-guide-slug]').forEach(a => { a.href = guidePrefix + '/guide/' + a.getAttribute('data-guide-slug') + '/'; });
+    const hubLink = document.querySelector('[data-guide-hub]');
+    if (hubLink) hubLink.href = guidePrefix + '/guide/';
   }
 
   function renderDistances() {
@@ -704,19 +844,54 @@ const AV = (function () {
 
   function renderAll() { renderText(); renderDistances(); renderReviews(); renderFaqs(); }
 
+  const LANGS = ['it', 'en', 'de', 'fr'];
+
   function setLang(l) {
-    if (l !== 'it' && l !== 'en') return;
+    if (LANGS.indexOf(l) === -1) return;
     lang = l;
     try { localStorage.setItem('av-lang', l); } catch (e) {}
     renderAll();
+    closeLangMenu();
+  }
+
+  function detectLang() {
+    const n = (navigator.language || '').toLowerCase();
+    if (n.indexOf('it') === 0) return 'it';
+    if (n.indexOf('de') === 0) return 'de';
+    if (n.indexOf('fr') === 0) return 'fr';
+    return 'en';
   }
 
   function init() {
     let saved = null;
     try { saved = localStorage.getItem('av-lang'); } catch (e) {}
-    if (saved === 'it' || saved === 'en') lang = saved;
-    else if ((navigator.language || '').toLowerCase().indexOf('it') !== 0) lang = 'en';
+    lang = (LANGS.indexOf(saved) !== -1) ? saved : detectLang();
     renderAll();
+    initLangMenu();
+  }
+
+  function closeLangMenu() {
+    const menu = document.getElementById('av-lang-menu'), btn = document.getElementById('av-lang-btn');
+    if (!menu || !btn) return;
+    menu.hidden = true;
+    btn.setAttribute('aria-expanded', 'false');
+  }
+
+  function initLangMenu() {
+    const btn = document.getElementById('av-lang-btn'), menu = document.getElementById('av-lang-menu');
+    if (!btn || !menu) return;
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = menu.hidden;
+      menu.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', (e) => {
+      if (!menu.hidden && !menu.contains(e.target) && e.target !== btn) closeLangMenu();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !menu.hidden) { closeLangMenu(); btn.focus(); }
+    });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
@@ -735,9 +910,11 @@ const AV = (function () {
   const reduce = () => mq.matches;
   const L = {
     it:{ prev:'Foto precedente', next:'Foto successiva', close:'Chiudi (Esc)', dialog:'Galleria fotografica' },
-    en:{ prev:'Previous photo', next:'Next photo', close:'Close (Esc)', dialog:'Photo gallery' }
+    en:{ prev:'Previous photo', next:'Next photo', close:'Close (Esc)', dialog:'Photo gallery' },
+    de:{ prev:'Vorheriges Foto', next:'Nächstes Foto', close:'Schließen (Esc)', dialog:'Fotogalerie' },
+    fr:{ prev:'Photo précédente', next:'Photo suivante', close:'Fermer (Échap)', dialog:'Galerie photo' }
   };
-  const tr = k => (L[(document.documentElement.lang==='en')?'en':'it'])[k];
+  const tr = k => (L[document.documentElement.lang] || L.it)[k];
 
   let items = [];           // {src, alt, el}
   let idx = 0, isOpen = false, lastFocus = null;
