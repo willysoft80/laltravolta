@@ -418,10 +418,11 @@
   </div>
 
   <!-- RECENSIONI -->
-  <div class="av-sec av-pad" style="padding:78px 64px 84px;background:#EFE6D4;text-align:center">
+  <div id="recensioni" class="av-sec av-pad" style="padding:78px 64px 84px;background:#EFE6D4;text-align:center">
     <div data-i18n="reviewsLabel" style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8A7A3F;margin-bottom:14px">Dicono di noi</div>
     <h2 data-i18n="reviewsTitle" style="margin:0 0 42px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:40px;color:#2A2417">Ospiti felici.</h2>
     <div id="reviews" class="av-grid3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left;max-width:1200px;margin:0 auto"></div>
+    <div id="reviews-cta"></div>
   </div>
 
   <!-- FAQ -->
@@ -529,6 +530,9 @@ const AV = (function () {
       addr:'San Pietro Vernotico (BR) · Puglia',
       reachWa:'Scrivi su WhatsApp', reachCall:'Chiama',
       rights:'Tutti i diritti riservati',
+      srcGoogle:'Recensione Google', srcBook:'Dal quaderno di casa',
+      transFrom:{ it:'Tradotto dall\'italiano', en:'Tradotto dall\'inglese', de:'Tradotto dal tedesco', fr:'Tradotto dal francese' },
+      reviewsAll:'Leggi tutte le recensioni su Google', reviewsWrite:'Lascia una recensione',
       guideLabel:'Guide', guideTitle:'Scopri il Salento',
       guideSub:'Consigli pratici per goderti la vacanza: il mare, le attrazioni per le famiglie, la cucina e i tesori del Salento a portata di mano.',
       g1t:'Adriatico o Ionio?', g1d:'Da noi non devi scegliere: due mari a 13 e 35 minuti, uno per ogni vento.',
@@ -563,6 +567,9 @@ const AV = (function () {
       addr:'San Pietro Vernotico (BR) · Apulia',
       reachWa:'Message on WhatsApp', reachCall:'Call',
       rights:'All rights reserved',
+      srcGoogle:'Google review', srcBook:'From the guest book',
+      transFrom:{ it:'Translated from Italian', en:'Translated from English', de:'Translated from German', fr:'Translated from French' },
+      reviewsAll:'Read all reviews on Google', reviewsWrite:'Leave a review',
       guideLabel:'Guides', guideTitle:'Discover Salento',
       guideSub:'Practical tips for your stay: the sea, family attractions, local food and Salento\'s treasures within easy reach.',
       g1t:'Adriatic or Ionian?', g1d:'No need to choose: two seas at 13 and 35 minutes — one for every wind.',
@@ -597,6 +604,9 @@ const AV = (function () {
       addr:'San Pietro Vernotico (BR) · Apulien',
       reachWa:'Auf WhatsApp schreiben', reachCall:'Anrufen',
       rights:'Alle Rechte vorbehalten',
+      srcGoogle:'Google-Bewertung', srcBook:'Aus dem Gästebuch',
+      transFrom:{ it:'Aus dem Italienischen übersetzt', en:'Aus dem Englischen übersetzt', de:'Aus dem Deutschen übersetzt', fr:'Aus dem Französischen übersetzt' },
+      reviewsAll:'Alle Bewertungen auf Google lesen', reviewsWrite:'Bewertung schreiben',
       guideLabel:'Guides', guideTitle:'Entdecken Sie das Salento',
       guideSub:'Praktische Tipps für Ihren Urlaub: das Meer, Ausflüge für Familien, die Küche und die Schätze des Salento in greifbarer Nähe.',
       g1t:'Adria oder Ionisches Meer?', g1d:'Bei uns müssen Sie sich nicht entscheiden: zwei Meere in 13 und 35 Minuten, für jeden Wind das Passende.',
@@ -631,6 +641,9 @@ const AV = (function () {
       addr:'San Pietro Vernotico (BR) · Pouilles',
       reachWa:'Écrire sur WhatsApp', reachCall:'Appeler',
       rights:'Tous droits réservés',
+      srcGoogle:'Avis Google', srcBook:'Du livre d\'or',
+      transFrom:{ it:'Traduit de l\'italien', en:'Traduit de l\'anglais', de:'Traduit de l\'allemand', fr:'Traduit du français' },
+      reviewsAll:'Lire tous les avis sur Google', reviewsWrite:'Laisser un avis',
       guideLabel:'Guides', guideTitle:'Découvrir le Salento',
       guideSub:'Des conseils pratiques pour profiter de votre séjour : la mer, les attractions en famille, la cuisine et les trésors du Salento à portée de main.',
       g1t:'Adriatique ou mer Ionienne ?', g1d:'Avec nous, pas besoin de choisir : deux mers à 13 et 35 minutes, une pour chaque vent.',
@@ -693,28 +706,28 @@ const AV = (function () {
     ]
   };
 
-  const REVIEWS = {
-    it: [
-      { quote:'Una casa bellissima e curata nei minimi dettagli. La volta in pietra è uno spettacolo e la posizione comodissima.', who:'Giulia · Bologna' },
-      { quote:'Accoglienza impeccabile e tutto pulitissimo. Punto di partenza perfetto per le spiagge del Salento.', who:'Marco · Milano' },
-      { quote:'Ci siamo sentiti subito a casa. Torneremo di sicuro un’altra volta!', who:'Sara & Luca · Torino' }
-    ],
-    en: [
-      { quote:'A beautiful home, cared for in every detail. The stone vault is stunning and the location is so convenient.', who:'Giulia · Bologna' },
-      { quote:'Impeccable welcome and spotlessly clean. The perfect base for Salento’s beaches.', who:'Marco · Milan' },
-      { quote:'We felt at home straight away. We’ll definitely be back another time!', who:'Sara & Luca · Turin' }
-    ],
-    de: [
-      { quote:'Ein wunderschönes Haus, bis ins kleinste Detail gepflegt. Das Steingewölbe ist spektakulär und die Lage sehr bequem.', who:'Giulia · Bologna' },
-      { quote:'Herzlicher Empfang und alles blitzsauber. Der perfekte Ausgangspunkt für die Strände des Salento.', who:'Marco · Mailand' },
-      { quote:'Wir haben uns sofort wie zu Hause gefühlt. Wir kommen ganz sicher wieder!', who:'Sara & Luca · Turin' }
-    ],
-    fr: [
-      { quote:'Une très belle maison, soignée dans les moindres détails. La voûte en pierre est splendide et l\'emplacement très pratique.', who:'Giulia · Bologne' },
-      { quote:'Accueil impeccable et tout est immaculé. Le point de départ parfait pour les plages du Salento.', who:'Marco · Milan' },
-      { quote:'Nous nous sommes tout de suite sentis chez nous. Nous reviendrons certainement une autre fois !', who:'Sara & Luca · Turin' }
-    ]
-  };
+  /* === RECENSIONI REALI DEGLI OSPITI ===
+     Solo feedback autentici. Se l'elenco resta vuoto la sezione non viene mostrata.
+       quote: testo ORIGINALE dell'ospite   orig: lingua ('it'|'en'|'de'|'fr')
+       t: traduzioni { it,en,de,fr }        who/place/date: firma, citta', data
+       src: 'book' (quaderno di casa) | 'google'
+     Le recensioni Google vengono aggiunte in automatico da data/google-reviews.json */
+  const REVIEWS = [
+    {
+      quote:'Che dire, siamo stati benissimo in questa splendida casa, curata nei minimi dettagli, pulitissima e ordinata\u2026 Ci hanno subito colpiti i meravigliosi soffitti a volte, un vero pregio valorizzato al meglio da Fabiana e suo marito, che fin dal primo istante ci hanno fatto sentire a casa!',
+      orig:'it',
+      t:{
+        en:'What can we say \u2014 we had a wonderful stay in this beautiful home, cared for in every detail, spotlessly clean and tidy\u2026 We were immediately struck by the marvellous vaulted ceilings, a real gem shown off at its best by Fabiana and her husband, who made us feel at home from the very first moment!',
+        de:'Was soll man sagen \u2014 wir hatten einen wunderbaren Aufenthalt in diesem herrlichen Haus, bis ins kleinste Detail gepflegt, blitzsauber und ordentlich\u2026 Sofort beeindruckt haben uns die wundersch\u00f6nen Gew\u00f6lbedecken, ein echtes Schmuckst\u00fcck, das von Fabiana und ihrem Mann bestens zur Geltung gebracht wird \u2014 sie haben uns vom ersten Augenblick an das Gef\u00fchl gegeben, zu Hause zu sein!',
+        fr:'Que dire \u2014 nous avons pass\u00e9 un s\u00e9jour merveilleux dans cette splendide maison, soign\u00e9e dans les moindres d\u00e9tails, impeccablement propre et rang\u00e9e\u2026 Nous avons tout de suite \u00e9t\u00e9 frapp\u00e9s par les magnifiques plafonds vo\u00fbt\u00e9s, un v\u00e9ritable joyau mis en valeur par Fabiana et son mari, qui nous ont fait sentir chez nous d\u00e8s le premier instant !'
+      },
+      who:'Sara e Alfredo', place:'Pistoia', src:'book'
+    }
+  ];
+
+  /* Link Google (dal profilo Google Business). Vuoti = pulsanti nascosti. */
+  const GOOGLE_REVIEWS_URL = '';
+  const GOOGLE_WRITE_URL = '';
 
   const FAQS = {
     it: [
@@ -759,6 +772,7 @@ const AV = (function () {
     ]
   };
 
+  let GOOGLE_REVIEWS = [];
   let lang = 'it';
   let openFaq = 0;
 
@@ -801,12 +815,42 @@ const AV = (function () {
   }
 
   function renderReviews() {
-    document.getElementById('reviews').innerHTML = REVIEWS[lang].map(r => `
-      <div style="background:#F5EEE0;border:1px solid rgba(42,36,23,.10);padding:32px 28px;display:flex;flex-direction:column;gap:18px">
-        <span style="font-family:'Cormorant Garamond',serif;font-size:30px;line-height:0;color:#8A7A3F;height:14px">&ldquo;</span>
-        <p style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18.5px;line-height:1.5;color:#3a3327">${esc(r.quote)}</p>
-        <span style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8a8268;margin-top:auto">${esc(r.who)}</span>
-      </div>`).join('');
+    const t = COPY[lang];
+    const sec = document.getElementById('recensioni');
+    const wrap = document.getElementById('reviews');
+    const cta = document.getElementById('reviews-cta');
+    const all = REVIEWS.concat(GOOGLE_REVIEWS);
+    if (!all.length) { if (sec) sec.hidden = true; return; }
+    if (sec) sec.hidden = false;
+
+    const cols = Math.min(all.length, 3);
+    wrap.style.gridTemplateColumns = 'repeat(' + cols + ',1fr)';
+    wrap.style.maxWidth = (cols === 1 ? 640 : cols === 2 ? 920 : 1200) + 'px';
+
+    wrap.innerHTML = all.map(function (r) {
+      const tr = (r.orig !== lang && r.t && r.t[lang]) ? r.t[lang] : null;
+      const meta = [r.who, r.place, r.date && r.date[lang]].filter(Boolean).join(' \u00b7 ');
+      const badge = r.src === 'book' ? t.srcBook : t.srcGoogle;
+      const trBlock = tr
+        ? '<p style="margin:0;padding-top:13px;border-top:1px solid rgba(42,36,23,.10);font-size:14px;line-height:1.6;color:#645c47;font-weight:300">'
+          + '<span style="display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#8a8268;margin-bottom:6px">' + esc((t.transFrom || {})[r.orig] || '') + '</span>'
+          + esc(tr) + '</p>'
+        : '';
+      return '<div style="background:#F5EEE0;border:1px solid rgba(42,36,23,.10);padding:30px 28px;display:flex;flex-direction:column;gap:14px">'
+        + '<span style="font-family:Cormorant Garamond,serif;font-size:30px;line-height:0;color:#8A7A3F;height:14px">&ldquo;</span>'
+        + '<p style="margin:0;font-family:Cormorant Garamond,serif;font-style:italic;font-size:18.5px;line-height:1.5;color:#3a3327">' + esc(r.quote) + '</p>'
+        + trBlock
+        + '<span style="font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8a8268;margin-top:auto">' + esc(meta) + '</span>'
+        + '<span style="font-size:11px;letter-spacing:.06em;color:#6E6132">' + esc(badge) + '</span>'
+        + '</div>';
+    }).join('');
+
+    if (cta) {
+      const b = [];
+      if (GOOGLE_REVIEWS_URL) b.push('<a href="' + GOOGLE_REVIEWS_URL + '" target="_blank" rel="noopener" style="text-decoration:none;border:1px solid rgba(42,36,23,.30);color:#4c4636;font-size:12.5px;letter-spacing:.08em;padding:13px 24px;border-radius:2px">' + esc(t.reviewsAll) + '</a>');
+      if (GOOGLE_WRITE_URL) b.push('<a href="' + GOOGLE_WRITE_URL + '" target="_blank" rel="noopener" class="av-cta" style="text-decoration:none;background:#6E6132;color:#F5EEE0;font-size:12.5px;letter-spacing:.08em;padding:13px 24px;border-radius:2px">' + esc(t.reviewsWrite) + '</a>');
+      cta.innerHTML = b.length ? '<div style="display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin-top:38px">' + b.join('') + '</div>' : '';
+    }
   }
 
   function renderFaqs() {
@@ -868,6 +912,19 @@ const AV = (function () {
     lang = (LANGS.indexOf(saved) !== -1) ? saved : detectLang();
     renderAll();
     initLangMenu();
+    loadGoogleReviews();
+  }
+
+  /* Recensioni Google: file statico rigenerato ogni notte da GitHub Actions.
+     Se manca o non risponde, restano solo quelle interne: nessun errore visibile. */
+  function loadGoogleReviews() {
+    if (typeof fetch !== 'function') return;
+    fetch('/data/google-reviews.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (Array.isArray(d) && d.length) { GOOGLE_REVIEWS = d; renderReviews(); }
+      })
+      .catch(function () {});
   }
 
   function closeLangMenu() {
