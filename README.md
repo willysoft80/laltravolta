@@ -46,6 +46,10 @@ laltravolta/
   (e `-1280` per alcune).
 - Immagini hero delle guide (`guide-*.jpg`), provenienti da **Wikimedia Commons**;
   i crediti CC sono indicati nelle didascalie delle rispettive pagine.
+- Le pagine usano le versioni `.webp` (qualità 80) delle foto della casa e di
+  `guide-cibo`, `guide-lecce-notte`, `guide-mare-ionio`; i `.jpeg`/`.jpg` restano
+  come sorgenti e per og:image e JSON-LD. Le altre foto delle guide restano in JPEG
+  (con WebP il guadagno era sotto il 15%).
 
 ### `google-business/`
 
