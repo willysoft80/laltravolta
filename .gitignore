@@ -16,3 +16,11 @@ Desktop.ini
 
 # cartella di lavoro asset per Google Business (non deployata)
 google-business/
+
+# Home in EN/DE/FR: generate da scripts/build-lang.mjs durante il deploy
+/en/index.html
+/de/index.html
+/fr/index.html
+
+# Cartella di pubblicazione creata dai workflow
+_site/

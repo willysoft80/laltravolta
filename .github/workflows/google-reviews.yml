@@ -58,11 +58,19 @@ jobs:
         if: steps.commit.outputs.cambiato == 'si'
         uses: actions/configure-pages@v5
 
+      - name: Genera le home EN/DE/FR
+        if: steps.commit.outputs.cambiato == 'si'
+        run: node scripts/build-lang.mjs
+      - name: Prepara i file da pubblicare (senza README, script e configurazione)
+        if: steps.commit.outputs.cambiato == 'si'
+        run: |
+          mkdir -p _site
+          rsync -a --exclude='.git' --exclude='.github' --exclude='scripts' --exclude='README.md' --exclude='.gitignore' --exclude='_site' ./ _site/
       - name: Carica il sito
         if: steps.commit.outputs.cambiato == 'si'
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
 
       - name: Pubblica
         id: deployment
