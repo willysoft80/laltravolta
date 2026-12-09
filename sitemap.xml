@@ -67,6 +67,48 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.laltravolta.it/en/guide/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.laltravolta.it/en/guide/adriatico-o-ionio-salento/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.laltravolta.it/en/guide/dormire-vicino-carrisiland/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.laltravolta.it/en/guide/spiagge-vicino-san-pietro-vernotico/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.laltravolta.it/en/guide/salento-con-bambini/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.laltravolta.it/en/guide/cosa-vedere-dintorni-san-pietro-vernotico/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.laltravolta.it/en/guide/cosa-mangiare-salento/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.laltravolta.it/de/guide/</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
