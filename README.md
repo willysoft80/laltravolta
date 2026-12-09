@@ -17,6 +17,7 @@ laltravolta/
 ├── robots.txt         ← per i motori di ricerca
 ├── sitemap.xml        ← mappa del sito (home IT/EN/DE/FR + guide IT/DE/FR)
 ├── privacy/           ← informativa privacy e cookie
+├── en/guide/ de/guide/ fr/guide/ ← guide tradotte (stessi slug italiani)
 ├── guide/             ← hub (index.html) + 6 guide SEO, una per cartella
 │   ├── adriatico-o-ionio-salento/
 │   ├── spiagge-vicino-san-pietro-vernotico/

@@ -95,8 +95,28 @@
     { "@type": "LocationFeatureSpecification", "name": "Giardino privato", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Cucina attrezzata", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Aria condizionata", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Parcheggio nelle vicinanze", "value": true }
-  ]
+    { "@type": "LocationFeatureSpecification", "name": "Parcheggio nelle vicinanze", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Animali di piccola taglia ammessi (con supplemento)", "value": true }
+  ],
+  "logo": "https://www.laltravolta.it/assets/logo-mark.png",
+  "containsPlace": {
+    "@type": "Accommodation",
+    "name": "L'altra Volta · appartamento con volta a stella",
+    "occupancy": { "@type": "QuantitativeValue", "maxValue": 4 },
+    "petsAllowed": true
+  }
+}
+</script>
+<!-- Dati strutturati sito (lingue disponibili) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.laltravolta.it/#website",
+  "name": "L'altra Volta",
+  "url": "https://www.laltravolta.it/",
+  "inLanguage": ["it", "en", "de", "fr"],
+  "publisher": { "@id": "https://www.laltravolta.it/#lodging" }
 }
 </script>
 <!-- Dati strutturati FAQ -->
@@ -836,7 +856,7 @@ const AV = (function () {
       const wa = 'https://wa.me/393280522050?text=' + encodeURIComponent(t.waText);
       document.querySelectorAll('a[href^="https://wa.me/393280522050"]').forEach(a => { a.href = wa; });
     }
-    const guidePrefix = (lang === 'de' || lang === 'fr') ? '/' + lang : '';
+    const guidePrefix = (lang === 'en' || lang === 'de' || lang === 'fr') ? '/' + lang : '';
     document.querySelectorAll('[data-guide-slug]').forEach(a => { a.href = guidePrefix + '/guide/' + a.getAttribute('data-guide-slug') + '/'; });
     const hubLink = document.querySelector('[data-guide-hub]');
     if (hubLink) hubLink.href = guidePrefix + '/guide/';

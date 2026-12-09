@@ -114,6 +114,9 @@ for (const [l, m] of Object.entries(META)) {
   h = h.replace(/(\s(?:src|href)=")(assets|photos)\//g, '$1/$2/');
   h = h.replace(/(\ssrcset=")([^"]*)"/g, (s0, p1, list) => p1 + list.replace(/(^|,\s*)(photos)\//g, '$1/$2/') + '"');
 
+  // Link alle guide nella lingua della pagina (anche senza JavaScript)
+  h = h.split('href="/guide/').join(`href="/${l}/guide/`);
+
   // Testi visibili pre-renderizzati (lo script li riscrive comunque al caricamento)
   h = h.replace(/(<[a-z][^>]*\sdata-i18n="(\w+)"[^>]*>)([^<]*)(<)/g, (s0, open, key, _txt, lt) =>
     (COPY[l][key] != null ? open + esc(COPY[l][key]) + lt : s0));
