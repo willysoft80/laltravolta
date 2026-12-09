@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-page-lang="it">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,6 +9,11 @@
 <meta name="theme-color" content="#8A7A3F">
 <meta name="google-site-verification" content="H733T7WZboVzjaTI_8K1P5WJFKyCWfiV-WCwhfgAxkE">
 <link rel="canonical" href="https://www.laltravolta.it/">
+<link rel="alternate" hreflang="it" href="https://www.laltravolta.it/">
+<link rel="alternate" hreflang="en" href="https://www.laltravolta.it/en/">
+<link rel="alternate" hreflang="de" href="https://www.laltravolta.it/de/">
+<link rel="alternate" hreflang="fr" href="https://www.laltravolta.it/fr/">
+<link rel="alternate" hreflang="x-default" href="https://www.laltravolta.it/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
 <!-- Social preview (WhatsApp / Facebook) -->
@@ -33,10 +38,13 @@
 <link rel="icon" type="image/png" href="assets/favicon-48.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
+<!-- Font ora ospitati in locale (privacy: nessuna richiesta a Google). Link originali disattivati:
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
+-->
+<link rel="stylesheet" href="/assets/fonts/fonts.css">
 
 <!-- Dati strutturati per Google (scheda struttura ricettiva) -->
 <script type="application/ld+json">
@@ -53,6 +61,7 @@
     "https://www.laltravolta.it/photos/orig-12.jpeg"
   ],
   "url": "https://www.laltravolta.it/",
+  "identifier": { "@type": "PropertyValue", "propertyID": "CIN", "value": "IT074016C200128295" },
   "telephone": "+393280522050",
   "email": "prenotazioni@laltravolta.it",
   "sameAs": [
@@ -222,9 +231,9 @@
 
 <div id="av-intro" role="presentation">
   <div class="aii">
-    <img class="ai-vault" src="assets/vault.png" alt="" aria-hidden="true">
-    <img class="ai-word" src="assets/logo-word-light.svg" alt="L'altra Volta">
-    <div class="ai-sub">CASA VACANZA</div>
+    <img class="ai-vault" src="assets/vault.webp" alt="" aria-hidden="true" width="470" height="470">
+    <img class="ai-word" src="assets/logo-word-light.svg" width="765" height="153" alt="L'altra Volta">
+    <div class="ai-sub">CASA VACANZE</div>
     <div class="ai-div"><span></span><i>&bull;</i><b>&#10022;</b><i>&bull;</i><span></span></div>
   </div>
 </div>
@@ -251,25 +260,25 @@
   <nav class="av-nav av-pad" aria-label="Navigazione principale" style="position:sticky;top:0;z-index:50;height:80px;display:flex;align-items:center;justify-content:space-between;padding:0 56px;background:rgba(245,238,224,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(42,36,23,.10)">
     <a href="#top" style="display:flex;align-items:center;gap:13px">
       <span style="width:46px;height:46px;border-radius:50%;background:#fff;border:1px solid rgba(138,122,63,.30);display:flex;align-items:center;justify-content:center">
-        <img src="assets/logo-art.png" alt="L'altra Volta" style="width:30px;height:30px;object-fit:contain">
+        <img src="assets/logo-art-64.png" alt="L'altra Volta" width="30" height="30" style="width:30px;height:30px;object-fit:contain">
       </span>
-      <img src="assets/logo-word-olive.svg" alt="L'altra Volta" style="height:30px;width:auto">
+      <img src="assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta" style="height:30px;width:auto">
     </a>
     <div class="av-navlinks" style="display:flex;align-items:center;gap:30px;font-size:13px;letter-spacing:.04em;color:#4c4636">
       <a href="#casa" data-i18n="navHome">La casa</a><a href="#volta" data-i18n="navVolta">La Volta</a><a href="#galleria" data-i18n="navGallery">Galleria</a><a href="#dintorni" data-i18n="navAround">Dintorni</a><a href="#guide" data-i18n="navGuide">Guide</a><a href="#contatti" data-i18n="navContact">Contatti</a>
     </div>
     <div style="display:flex;align-items:center;gap:20px">
       <div class="av-lang" id="av-lang" style="position:relative">
-        <button type="button" id="av-lang-btn" aria-haspopup="true" aria-expanded="false" aria-controls="av-lang-menu" aria-label="Lingua" style="appearance:none;-webkit-appearance:none;background:none;border:1px solid rgba(42,36,23,.20);border-radius:2px;padding:8px 10px;display:flex;align-items:center;gap:6px;font:inherit;font-size:12px;letter-spacing:.10em;color:#4c4636;cursor:pointer;min-height:40px">
+        <button type="button" id="av-lang-btn" aria-expanded="false" aria-controls="av-lang-menu" aria-label="Lingua" style="appearance:none;-webkit-appearance:none;background:none;border:1px solid rgba(42,36,23,.20);border-radius:2px;padding:8px 10px;display:flex;align-items:center;gap:6px;font:inherit;font-size:12px;letter-spacing:.10em;color:#4c4636;cursor:pointer;min-height:40px">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.2 2.4 3.5 5.6 3.5 9s-1.3 6.6-3.5 9c-2.2-2.4-3.5-5.6-3.5-9S9.8 5.4 12 3Z"/></svg>
           <span id="av-lang-current">IT</span>
           <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true" style="margin-left:1px"><path d="m6 9 6 6 6-6"/></svg>
         </button>
-        <div id="av-lang-menu" role="menu" aria-label="Scegli la lingua" hidden style="position:absolute;top:calc(100% + 8px);right:0;min-width:150px;background:#fff;border:1px solid rgba(42,36,23,.14);border-radius:3px;box-shadow:0 14px 32px rgba(42,36,23,.16);padding:6px;z-index:60">
-          <button type="button" class="av-lang-opt" role="menuitem" data-lang="it" onclick="AV.setLang('it')">Italiano</button>
-          <button type="button" class="av-lang-opt" role="menuitem" data-lang="en" onclick="AV.setLang('en')">English</button>
-          <button type="button" class="av-lang-opt" role="menuitem" data-lang="de" onclick="AV.setLang('de')">Deutsch</button>
-          <button type="button" class="av-lang-opt" role="menuitem" data-lang="fr" onclick="AV.setLang('fr')">Français</button>
+        <div id="av-lang-menu" aria-label="Scegli la lingua" hidden style="position:absolute;top:calc(100% + 8px);right:0;min-width:150px;background:#fff;border:1px solid rgba(42,36,23,.14);border-radius:3px;box-shadow:0 14px 32px rgba(42,36,23,.16);padding:6px;z-index:60">
+          <button type="button" class="av-lang-opt" data-lang="it" lang="it" onclick="AV.setLang('it')">Italiano</button>
+          <button type="button" class="av-lang-opt" data-lang="en" lang="en" onclick="AV.setLang('en')">English</button>
+          <button type="button" class="av-lang-opt" data-lang="de" lang="de" onclick="AV.setLang('de')">Deutsch</button>
+          <button type="button" class="av-lang-opt" data-lang="fr" lang="fr" onclick="AV.setLang('fr')">Français</button>
         </div>
       </div>
       <a href="https://wa.me/393280522050" target="_blank" rel="noopener" class="av-cta" data-i18n="book" style="text-decoration:none;background:#8A7A3F;color:#F5EEE0;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;padding:12px 22px;border-radius:1px">Prenota</a>
@@ -294,15 +303,15 @@
       <div class="av-fade" data-i18n="heroMeta" style="margin-top:46px;padding-top:18px;border-top:1px solid rgba(42,36,23,.12);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#8a8268;animation-delay:.32s">4 posti letto · Giardino · 5 min dalla stazione</div>
     </div>
     <div style="width:53%;position:relative;background:#ddd;min-height:420px">
-      <img src="photos/orig-02.jpeg" srcset="photos/orig-02-800.jpeg 800w, photos/orig-02-1280.jpeg 1280w, photos/orig-02.jpeg 1600w" sizes="(max-width:880px) 100vw, 53vw" alt="Soggiorno con volta a stella in pietra, casa vacanze L'altra Volta a San Pietro Vernotico nel Salento" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" fetchpriority="high">
+      <img width="1600" height="900" src="photos/orig-02.jpeg" srcset="photos/orig-02-800.jpeg 800w, photos/orig-02-1280.jpeg 1280w, photos/orig-02.jpeg 1600w" sizes="(max-width:880px) 100vw, 53vw" alt="Soggiorno con volta a stella in pietra, casa vacanze L'altra Volta a San Pietro Vernotico nel Salento" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" fetchpriority="high">
     </div>
   </div>
 
   <!-- LA VOLTA / STORY -->
   <div id="volta" class="av-sec av-split" style="position:relative;display:flex;align-items:stretch;background:#EFE6D4;overflow:hidden">
-    <img src="assets/logo-art.png" alt="" aria-hidden="true" style="position:absolute;right:-60px;top:30px;width:300px;opacity:.07;pointer-events:none">
+    <img src="assets/logo-art.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" width="586" height="618" style="position:absolute;right:-60px;top:30px;width:300px;height:auto;opacity:.07;pointer-events:none">
     <div style="width:44%;position:relative;min-height:480px">
-      <img src="photos/orig-03.jpeg" srcset="photos/orig-03-800.jpeg 800w, photos/orig-03-1280.jpeg 1280w, photos/orig-03.jpeg 1448w" sizes="(max-width:880px) 100vw, 44vw" alt="La volta a stella in pietra leccese" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+      <img width="1448" height="1086" src="photos/orig-03.jpeg" srcset="photos/orig-03-800.jpeg 800w, photos/orig-03-1280.jpeg 1280w, photos/orig-03.jpeg 1448w" sizes="(max-width:880px) 100vw, 44vw" alt="La volta a stella in pietra leccese" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
     </div>
     <div class="av-pad" style="width:56%;padding:78px 64px;display:flex;flex-direction:column;justify-content:center;position:relative">
       <div data-i18n="nameLabel" style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8A7A3F;margin-bottom:18px">Il nome</div>
@@ -316,7 +325,7 @@
   <div id="casa" class="av-sec av-pad" style="padding:84px 64px 90px;text-align:center">
     <div data-i18n="homeLabel" style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8A7A3F;margin-bottom:16px">La casa</div>
     <h2 data-i18n="homeTitle" style="margin:0 auto;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:42px;line-height:1.1;color:#2A2417">Tutto il comfort, in ogni dettaglio.</h2>
-    <p data-i18n="homeIntro" style="margin:20px auto 0;max-width:560px;font-size:16px;line-height:1.7;color:#6E6552;font-weight:300">Un ampio soggiorno con volta a stella, una cucina completamente attrezzata, una camera confortevole, lavanderia, bagno e un grazioso giardino dove rilassarsi.</p>
+    <p data-i18n="homeIntro" style="margin:20px auto 0;max-width:560px;font-size:16px;line-height:1.7;color:#6E6552;font-weight:300">Un ampio soggiorno con volta a stella, una cucina completamente attrezzata, una camera confortevole, lavanderia, bagno e un grazioso giardino dove rilassarsi. Animali di piccola taglia benvenuti, con un piccolo supplemento.</p>
     <div class="av-grid3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;max-width:1100px;margin-left:auto;margin-right:auto;border-top:1px solid rgba(42,36,23,.12)">
       <div class="av-amen" style="padding:34px 26px;border-bottom:1px solid rgba(42,36,23,.12);border-right:1px solid rgba(42,36,23,.12);display:flex;flex-direction:column;align-items:center;gap:16px">
         <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#8A7A3F" stroke-width="1.3" stroke-linecap="round"><path d="M3 21V11C3 6 7 3 12 3s9 3 9 8v10"/><path d="M12 3v18"/></svg>
@@ -355,18 +364,18 @@
       <p data-i18n="gallerySub" style="margin:0;max-width:280px;font-size:14.5px;line-height:1.6;color:#6E6552;font-weight:300">Dai uno sguardo agli spazi della casa.</p>
     </div>
     <div class="av-grid4" style="display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:10px;max-width:1200px;margin:0 auto">
-      <div class="av-gal-item" style="grid-column:1/3;grid-row:1/3"><img src="photos/orig-02.jpeg" srcset="photos/orig-02-800.jpeg 800w, photos/orig-02-1280.jpeg 1280w, photos/orig-02.jpeg 1600w" sizes="(max-width:880px) 50vw, 600px" alt="Soggiorno con volta a stella" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item" style="grid-column:span 2"><img src="photos/orig-03.jpeg" srcset="photos/orig-03-800.jpeg 800w, photos/orig-03-1280.jpeg 1280w, photos/orig-03.jpeg 1448w" sizes="(max-width:880px) 50vw, 600px" alt="La volta a stella in pietra" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item" style="grid-column:span 2"><img src="photos/orig-01.jpeg" srcset="photos/orig-01-800.jpeg 800w, photos/orig-01.jpeg 1448w" sizes="(max-width:880px) 50vw, 600px" alt="Soggiorno e zona pranzo" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item" style="grid-column:span 2"><img src="photos/orig-04.jpeg" srcset="photos/orig-04-800.jpeg 800w, photos/orig-04.jpeg 1300w" sizes="(max-width:880px) 50vw, 600px" alt="Cucina completamente attrezzata" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item"><img src="photos/orig-05.jpeg" srcset="photos/orig-05-800.jpeg 800w, photos/orig-05.jpeg 900w" sizes="(max-width:880px) 50vw, 300px" alt="Cucina, dettaglio" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item"><img src="photos/orig-06.jpeg" srcset="photos/orig-06-800.jpeg 800w, photos/orig-06.jpeg 900w" sizes="(max-width:880px) 50vw, 300px" alt="Cucina e zona pranzo" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item" style="grid-column:span 2"><img src="photos/orig-07.jpeg" srcset="photos/orig-07-800.jpeg 800w, photos/orig-07.jpeg 900w" sizes="(max-width:880px) 50vw, 600px" alt="Zona pranzo con tavolo" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item" style="grid-column:span 2"><img src="photos/orig-12.jpeg" srcset="photos/orig-12-800.jpeg 800w, photos/orig-12.jpeg 1200w" sizes="(max-width:880px) 50vw, 600px" alt="Camera matrimoniale con letto e lampade a parete" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item"><img src="photos/orig-08.jpeg" srcset="photos/orig-08-800.jpeg 800w, photos/orig-08.jpeg 1281w" sizes="(max-width:880px) 50vw, 300px" alt="Bagno con doccia" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item"><img src="photos/orig-09.jpeg" srcset="photos/orig-09-800.jpeg 800w, photos/orig-09.jpeg 900w" sizes="(max-width:880px) 50vw, 300px" alt="Lavanderia dedicata" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item"><img src="photos/orig-10.jpeg" srcset="photos/orig-10-800.jpeg 800w, photos/orig-10.jpeg 1200w" sizes="(max-width:880px) 50vw, 300px" alt="Corte esterna con giardino privato" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div class="av-gal-item"><img src="photos/orig-15.jpeg" srcset="photos/orig-15-800.jpeg 800w, photos/orig-15.jpeg 1296w" sizes="(max-width:880px) 50vw, 300px" alt="Terrazza bianca con salottino esterno al tramonto" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item" style="grid-column:1/3;grid-row:1/3"><img width="1600" height="900" src="photos/orig-02.jpeg" srcset="photos/orig-02-800.jpeg 800w, photos/orig-02-1280.jpeg 1280w, photos/orig-02.jpeg 1600w" sizes="(max-width:880px) 50vw, 600px" alt="Soggiorno con volta a stella" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item" style="grid-column:span 2"><img width="1448" height="1086" src="photos/orig-03.jpeg" srcset="photos/orig-03-800.jpeg 800w, photos/orig-03-1280.jpeg 1280w, photos/orig-03.jpeg 1448w" sizes="(max-width:880px) 50vw, 600px" alt="La volta a stella in pietra" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item" style="grid-column:span 2"><img width="1448" height="1086" src="photos/orig-01.jpeg" srcset="photos/orig-01-800.jpeg 800w, photos/orig-01.jpeg 1448w" sizes="(max-width:880px) 50vw, 600px" alt="Soggiorno e zona pranzo" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item" style="grid-column:span 2"><img width="1300" height="1209" src="photos/orig-04.jpeg" srcset="photos/orig-04-800.jpeg 800w, photos/orig-04.jpeg 1300w" sizes="(max-width:880px) 50vw, 600px" alt="Cucina completamente attrezzata" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item"><img width="900" height="1600" src="photos/orig-05.jpeg" srcset="photos/orig-05-800.jpeg 800w, photos/orig-05.jpeg 900w" sizes="(max-width:880px) 50vw, 300px" alt="Cucina, dettaglio" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item"><img width="900" height="1600" src="photos/orig-06.jpeg" srcset="photos/orig-06-800.jpeg 800w, photos/orig-06.jpeg 900w" sizes="(max-width:880px) 50vw, 300px" alt="Cucina e zona pranzo" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item" style="grid-column:span 2"><img width="900" height="1600" src="photos/orig-07.jpeg" srcset="photos/orig-07-800.jpeg 800w, photos/orig-07.jpeg 900w" sizes="(max-width:880px) 50vw, 600px" alt="Zona pranzo con tavolo" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item" style="grid-column:span 2"><img width="1200" height="1600" src="photos/orig-12.jpeg" srcset="photos/orig-12-800.jpeg 800w, photos/orig-12.jpeg 1200w" sizes="(max-width:880px) 50vw, 600px" alt="Camera matrimoniale con letto e lampade a parete" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item"><img width="1281" height="1228" src="photos/orig-08.jpeg" srcset="photos/orig-08-800.jpeg 800w, photos/orig-08.jpeg 1281w" sizes="(max-width:880px) 50vw, 300px" alt="Bagno con doccia" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item"><img width="900" height="1600" src="photos/orig-09.jpeg" srcset="photos/orig-09-800.jpeg 800w, photos/orig-09.jpeg 900w" sizes="(max-width:880px) 50vw, 300px" alt="Lavanderia dedicata" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item"><img width="1200" height="1600" src="photos/orig-10.jpeg" srcset="photos/orig-10-800.jpeg 800w, photos/orig-10.jpeg 1200w" sizes="(max-width:880px) 50vw, 300px" alt="Corte esterna con giardino privato" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
+      <div class="av-gal-item"><img width="1296" height="1214" src="photos/orig-15.jpeg" srcset="photos/orig-15-800.jpeg 800w, photos/orig-15.jpeg 1296w" sizes="(max-width:880px) 50vw, 300px" alt="Terrazza bianca con salottino esterno al tramonto" loading="lazy" style="width:100%;height:100%;object-fit:cover"></div>
     </div>
   </div>
 
@@ -379,7 +388,15 @@
       <div id="distances"></div>
     </div>
     <div style="width:46%;min-width:320px;align-self:stretch;min-height:380px;border:1px solid rgba(42,36,23,.14);border-radius:2px;overflow:hidden">
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3034.3624124672206!2d17.990691376509545!3d40.489368351214246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1346808438bf3337%3A0x29d8140f85233c5d!2sVia%20Palma%2C%2022%2C%2072027%20San%20Pietro%20Vernotico%20BR!5e0!3m2!1sit!2sit!4v1782924817089!5m2!1sit!2sit" width="100%" height="100%" style="min-height:380px;filter:saturate(.7) sepia(.12)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mappa — Via Palma 22, San Pietro Vernotico (Salento)"></iframe>
+      <!-- Mappa caricata solo su richiesta (privacy: niente cookie Google senza consenso) -->
+      <div id="av-map-ph" style="height:100%;min-height:380px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:28px;text-align:center;background:#EFE6D4">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#6E6132" stroke-width="1.4" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:22px;color:#2A2417">Via Palma 22 · San Pietro Vernotico</div>
+        <p data-i18n="mapNote" style="margin:0;max-width:330px;font-size:13.5px;line-height:1.6;color:#645c47;font-weight:300">La mappa è fornita da Google: caricandola, Google può impostare cookie e ricevere il tuo indirizzo IP.</p>
+        <button type="button" id="av-map-load" class="av-cta" data-i18n="mapLoad" style="appearance:none;border:0;cursor:pointer;background:#6E6132;color:#F5EEE0;font:inherit;font-size:12.5px;letter-spacing:.10em;text-transform:uppercase;padding:13px 24px;border-radius:1px">Mostra la mappa</button>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Via%20Palma%2022%2C%20San%20Pietro%20Vernotico%2C%20BR" target="_blank" rel="noopener" data-i18n="mapOpen" style="font-size:13px;color:#6E6132;border-bottom:1px solid rgba(110,97,50,.4);text-decoration:none;padding-bottom:2px">Apri in Google Maps</a>
+      </div>
+      <iframe hidden data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3034.3624124672206!2d17.990691376509545!3d40.489368351214246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1346808438bf3337%3A0x29d8140f85233c5d!2sVia%20Palma%2C%2022%2C%2072027%20San%20Pietro%20Vernotico%20BR!5e0!3m2!1sit!2sit!4v1782924817089!5m2!1sit!2sit" width="100%" height="100%" style="min-height:380px;filter:saturate(.7) sepia(.12)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Mappa — Via Palma 22, San Pietro Vernotico (Salento)"></iframe>
     </div>
   </div>
 
@@ -438,7 +455,7 @@
 
   <!-- PRENOTA / FOOTER -->
   <footer id="contatti" class="av-sec av-pad" role="contentinfo" style="position:relative;background:#2A2417;color:#F5EEE0;padding:84px 64px 0;overflow:hidden">
-    <img src="assets/logo-art-light.png" alt="" aria-hidden="true" loading="lazy" decoding="async" style="position:absolute;right:30px;top:-30px;width:260px;opacity:.10;pointer-events:none">
+    <img src="assets/logo-art-light.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" width="586" height="618" style="position:absolute;right:30px;top:-30px;width:260px;height:auto;opacity:.10;pointer-events:none">
     <div style="position:relative;text-align:center">
       <div data-i18n="navContact" style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#c8b985;margin-bottom:16px">Contatti</div>
       <h2 data-i18n="bookTitle" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:44px;color:#F5EEE0">Prenota il tuo soggiorno.</h2>
@@ -449,21 +466,24 @@
         <a href="mailto:prenotazioni@laltravolta.it" style="box-sizing:border-box;min-width:250px;text-align:center;text-decoration:none;border:1px solid rgba(245,238,224,.35);color:#F5EEE0;font-size:13px;letter-spacing:.04em;padding:15px 20px;border-radius:1px">prenotazioni@laltravolta.it</a>
       </div>
       <div style="margin-top:24px;display:flex;justify-content:center;align-items:center;gap:26px">
-        <a href="https://www.facebook.com/people/Laltra-Volta/61591333029733/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" style="color:#c8b985;display:inline-flex">
+        <a href="https://www.facebook.com/people/Laltra-Volta/61591333029733/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook" style="color:#c8b985;display:inline-flex;padding:8px;margin:-8px">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 21.5v-7.6h2.55l.38-2.95h-2.93V9.06c0-.85.24-1.44 1.47-1.44h1.56V4.98c-.27-.04-1.2-.12-2.28-.12-2.26 0-3.8 1.38-3.8 3.9v2.18H7.8v2.95h2.55v7.61h3.05z"/></svg>
         </a>
-        <a href="https://www.instagram.com/laltra_volta/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" style="color:#c8b985;display:inline-flex">
+        <a href="https://www.instagram.com/laltra_volta/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" style="color:#c8b985;display:inline-flex;padding:8px;margin:-8px">
           <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.2" cy="6.8" r="1.25" fill="currentColor" stroke="none"/></svg>
         </a>
-        <a href="https://www.tiktok.com/@laltra_volta" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok" style="color:#c8b985;display:inline-flex">
+        <a href="https://www.tiktok.com/@laltra_volta" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok" style="color:#c8b985;display:inline-flex;padding:8px;margin:-8px">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
         </a>
       </div>
     </div>
     <div class="av-foot-bar" style="position:relative;margin-top:64px;padding:26px 0;border-top:1px solid rgba(245,238,224,.16);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;font-size:12.5px;letter-spacing:.04em;color:#b3a98f">
-      <img src="assets/logo-word-light.svg" alt="L'altra Volta" style="height:24px;width:auto;justify-self:start">
-      <span data-i18n="addr" style="text-align:center">San Pietro Vernotico (BR) · Puglia</span>
+      <img src="assets/logo-word-light.svg" width="765" height="153" alt="L'altra Volta" style="height:24px;width:auto;justify-self:start">
+      <span data-i18n="addr" style="text-align:center">Via Palma 22 · San Pietro Vernotico (BR) · Puglia</span>
       <span style="justify-self:end;text-align:right">&copy; L'altra Volta &middot; <span data-i18n="rights">Tutti i diritti riservati</span></span>
+    </div>
+    <div class="av-legal" style="position:relative;padding:0 0 26px;text-align:center;font-size:12px;letter-spacing:.06em;color:#b3a98f">
+      <span class="cin">CIN IT074016C200128295</span> &middot; <a href="/privacy/" data-i18n="privacyLink" style="color:#c8b985;text-decoration:none;border-bottom:1px solid rgba(200,185,133,.4)">Privacy e cookie</a>
     </div>
   </footer>
 
@@ -519,7 +539,7 @@ const AV = (function () {
       nameLabel:'Il nome', nameTitle:'Perché “L’altra Volta”.',
       nameBody:'Il nome nasce dalla sua anima più autentica: una splendida volta a stella in pietra che disegna il soffitto del soggiorno, firma della tradizione costruttiva salentina. “Volta” come architettura — e come l’invito a tornare, un’altra volta, in un luogo che sa di casa.',
       homeLabel:'La casa', homeTitle:'Tutto il comfort, in ogni dettaglio.',
-      homeIntro:'Un ampio soggiorno con volta a stella, una cucina completamente attrezzata, una camera confortevole, lavanderia, bagno e un grazioso giardino dove rilassarsi.',
+      homeIntro:'Un ampio soggiorno con volta a stella, una cucina completamente attrezzata, una camera confortevole, lavanderia, bagno e un grazioso giardino dove rilassarsi. Animali di piccola taglia benvenuti, con un piccolo supplemento.',
       am1:'Ampio soggiorno con volta a stella', am2:'Cucina completamente attrezzata', am3:'Camera matrimoniale · 4 posti letto', am4:'Lavanderia dedicata', am5:'Bagno e servizio', am6:'Giardino e corte privata',
       galleryLabel:'Galleria', galleryTitle:'Ambienti curati, luce mediterranea.', gallerySub:'Dai uno sguardo agli spazi della casa.',
       locLabel:'Posizione', locTitle:'Tra centro, mare e natura.',
@@ -527,9 +547,9 @@ const AV = (function () {
       reviewsLabel:'Dicono di noi', reviewsTitle:'Ospiti felici.',
       faqLabel:'Informazioni utili', faqTitle:'Domande frequenti.',
       bookTitle:'Prenota il tuo soggiorno.', bookSub:'Scrivici su WhatsApp o chiamaci: ti rispondiamo in poco tempo.',
-      addr:'San Pietro Vernotico (BR) · Puglia',
+      addr:'Via Palma 22 · San Pietro Vernotico (BR) · Puglia',
       reachWa:'Scrivi su WhatsApp', reachCall:'Chiama',
-      rights:'Tutti i diritti riservati',
+      rights:'Tutti i diritti riservati', privacyLink:'Privacy e cookie',
       srcGoogle:'Recensione Google', srcBook:'Dal quaderno di casa',
       transFrom:{ it:'Tradotto dall\'italiano', en:'Tradotto dall\'inglese', de:'Tradotto dal tedesco', fr:'Tradotto dal francese' },
       reviewsAll:'Leggi tutte le recensioni su Google', reviewsWrite:'Lascia una recensione',
@@ -544,6 +564,7 @@ const AV = (function () {
       guideAll:'Vedi tutte le guide →',
       skipLink:'Salta al contenuto', navAria:'Navigazione principale',
       mapTitle:'Mappa — Via Palma 22, San Pietro Vernotico (Salento)',
+      mapNote:'La mappa è fornita da Google: caricandola, Google può impostare cookie e ricevere il tuo indirizzo IP.', mapLoad:'Mostra la mappa', mapOpen:'Apri in Google Maps',
       waText:'Ciao! Vorrei informazioni su L\'altra Volta (disponibilità e prezzi).'
     },
     en: {
@@ -556,7 +577,7 @@ const AV = (function () {
       nameLabel:'The name', nameTitle:'Why “L’altra Volta”.',
       nameBody:'The name comes from its most authentic feature: a beautiful stone star vault that shapes the living-room ceiling — a signature of Salento craftsmanship. In Italian “volta” means both vault and “time”: an invitation to return, one more time, to a place that feels like home.',
       homeLabel:'The home', homeTitle:'Every comfort, in every detail.',
-      homeIntro:'A spacious living room beneath the star vault, a fully-equipped kitchen, a comfortable bedroom, laundry, bathroom and a lovely garden to unwind in.',
+      homeIntro:'A spacious living room beneath the star vault, a fully-equipped kitchen, a comfortable bedroom, laundry, bathroom and a lovely garden to unwind in. Small pets welcome, for a small surcharge.',
       am1:'Spacious living room with star vault', am2:'Fully-equipped kitchen', am3:'Double bedroom · sleeps 4', am4:'Dedicated laundry', am5:'Bathroom & WC', am6:'Garden & private courtyard',
       galleryLabel:'Gallery', galleryTitle:'Cared-for spaces, Mediterranean light.', gallerySub:'Take a look around the home.',
       locLabel:'Location', locTitle:'Between town, sea and nature.',
@@ -564,9 +585,9 @@ const AV = (function () {
       reviewsLabel:'Guest words', reviewsTitle:'Happy guests.',
       faqLabel:'Good to know', faqTitle:'Frequently asked.',
       bookTitle:'Book your stay.', bookSub:'Message us on WhatsApp or give us a call — we reply quickly.',
-      addr:'San Pietro Vernotico (BR) · Apulia',
+      addr:'Via Palma 22 · San Pietro Vernotico (BR) · Apulia',
       reachWa:'Message on WhatsApp', reachCall:'Call',
-      rights:'All rights reserved',
+      rights:'All rights reserved', privacyLink:'Privacy & cookies',
       srcGoogle:'Google review', srcBook:'From the guest book',
       transFrom:{ it:'Translated from Italian', en:'Translated from English', de:'Translated from German', fr:'Translated from French' },
       reviewsAll:'Read all reviews on Google', reviewsWrite:'Leave a review',
@@ -581,6 +602,7 @@ const AV = (function () {
       guideAll:'See all guides →',
       skipLink:'Skip to content', navAria:'Main navigation',
       mapTitle:'Map — Via Palma 22, San Pietro Vernotico (Salento)',
+      mapNote:'The map is provided by Google: loading it lets Google set cookies and receive your IP address.', mapLoad:'Show the map', mapOpen:'Open in Google Maps',
       waText:'Hi! I\'d like info about L\'altra Volta (availability and rates).'
     },
     de: {
@@ -593,7 +615,7 @@ const AV = (function () {
       nameLabel:'Der Name', nameTitle:'Warum „L’altra Volta“.',
       nameBody:'Der Name entspringt seinem authentischsten Merkmal: einem wunderschönen steinernen Sterngewölbe, das die Decke des Wohnzimmers ziert — ein Wahrzeichen salentinischer Baukunst. „Volta“ bedeutet auf Italienisch sowohl Gewölbe als auch „Mal“: eine Einladung, ein anderes Mal an einen Ort zurückzukehren, der sich wie zu Hause anfühlt.',
       homeLabel:'Das Haus', homeTitle:'Jeder Komfort, bis ins kleinste Detail.',
-      homeIntro:'Ein geräumiges Wohnzimmer unter dem Sterngewölbe, eine voll ausgestattete Küche, ein komfortables Schlafzimmer, Waschküche, Bad und ein hübscher Garten zum Entspannen.',
+      homeIntro:'Ein geräumiges Wohnzimmer unter dem Sterngewölbe, eine voll ausgestattete Küche, ein komfortables Schlafzimmer, Waschküche, Bad und ein hübscher Garten zum Entspannen. Kleine Haustiere sind gegen einen kleinen Aufpreis willkommen.',
       am1:'Geräumiges Wohnzimmer mit Sterngewölbe', am2:'Voll ausgestattete Küche', am3:'Doppelzimmer · 4 Schlafplätze', am4:'Eigene Waschküche', am5:'Bad und WC', am6:'Garten und privater Innenhof',
       galleryLabel:'Galerie', galleryTitle:'Gepflegte Räume, mediterranes Licht.', gallerySub:'Werfen Sie einen Blick in die Räume des Hauses.',
       locLabel:'Lage', locTitle:'Zwischen Ort, Meer und Natur.',
@@ -601,9 +623,9 @@ const AV = (function () {
       reviewsLabel:'Das sagen unsere Gäste', reviewsTitle:'Zufriedene Gäste.',
       faqLabel:'Gut zu wissen', faqTitle:'Häufige Fragen.',
       bookTitle:'Buchen Sie Ihren Aufenthalt.', bookSub:'Schreiben Sie uns auf WhatsApp oder rufen Sie an: wir antworten schnell.',
-      addr:'San Pietro Vernotico (BR) · Apulien',
+      addr:'Via Palma 22 · San Pietro Vernotico (BR) · Apulien',
       reachWa:'Auf WhatsApp schreiben', reachCall:'Anrufen',
-      rights:'Alle Rechte vorbehalten',
+      rights:'Alle Rechte vorbehalten', privacyLink:'Datenschutz & Cookies',
       srcGoogle:'Google-Bewertung', srcBook:'Aus dem Gästebuch',
       transFrom:{ it:'Aus dem Italienischen übersetzt', en:'Aus dem Englischen übersetzt', de:'Aus dem Deutschen übersetzt', fr:'Aus dem Französischen übersetzt' },
       reviewsAll:'Alle Bewertungen auf Google lesen', reviewsWrite:'Bewertung schreiben',
@@ -618,6 +640,7 @@ const AV = (function () {
       guideAll:'Alle Guides ansehen →',
       skipLink:'Zum Inhalt springen', navAria:'Hauptnavigation',
       mapTitle:'Karte — Via Palma 22, San Pietro Vernotico (Salento)',
+      mapNote:'Die Karte wird von Google bereitgestellt: Beim Laden kann Google Cookies setzen und Ihre IP-Adresse erhalten.', mapLoad:'Karte anzeigen', mapOpen:'In Google Maps öffnen',
       waText:'Hallo! Ich hätte gerne Informationen zu L\'altra Volta (Verfügbarkeit und Preise).'
     },
     fr: {
@@ -630,7 +653,7 @@ const AV = (function () {
       nameLabel:'Le nom', nameTitle:'Pourquoi « L’altra Volta ».',
       nameBody:'Le nom vient de son élément le plus authentique : une magnifique voûte étoilée en pierre qui dessine le plafond du salon, signature du savoir-faire salentin. « Volta » signifie à la fois voûte et « fois » en italien : une invitation à revenir, une autre fois, dans un lieu qui a le goût de la maison.',
       homeLabel:'La maison', homeTitle:'Tout le confort, dans les moindres détails.',
-      homeIntro:'Un vaste salon sous la voûte étoilée, une cuisine entièrement équipée, une chambre confortable, buanderie, salle de bains et un joli jardin où se détendre.',
+      homeIntro:'Un vaste salon sous la voûte étoilée, une cuisine entièrement équipée, une chambre confortable, buanderie, salle de bains et un joli jardin où se détendre. Les petits animaux sont les bienvenus, moyennant un petit supplément.',
       am1:'Vaste salon avec voûte étoilée', am2:'Cuisine entièrement équipée', am3:'Chambre double · 4 couchages', am4:'Buanderie dédiée', am5:'Salle de bains et WC', am6:'Jardin et cour privée',
       galleryLabel:'Galerie', galleryTitle:'Des espaces soignés, une lumière méditerranéenne.', gallerySub:'Découvrez les espaces de la maison.',
       locLabel:'Emplacement', locTitle:'Entre centre, mer et nature.',
@@ -638,9 +661,9 @@ const AV = (function () {
       reviewsLabel:'Ils en parlent', reviewsTitle:'Des hôtes heureux.',
       faqLabel:'Bon à savoir', faqTitle:'Questions fréquentes.',
       bookTitle:'Réservez votre séjour.', bookSub:'Écrivez-nous sur WhatsApp ou appelez-nous : nous répondons rapidement.',
-      addr:'San Pietro Vernotico (BR) · Pouilles',
+      addr:'Via Palma 22 · San Pietro Vernotico (BR) · Pouilles',
       reachWa:'Écrire sur WhatsApp', reachCall:'Appeler',
-      rights:'Tous droits réservés',
+      rights:'Tous droits réservés', privacyLink:'Confidentialité & cookies',
       srcGoogle:'Avis Google', srcBook:'Du livre d\'or',
       transFrom:{ it:'Traduit de l\'italien', en:'Traduit de l\'anglais', de:'Traduit de l\'allemand', fr:'Traduit du français' },
       reviewsAll:'Lire tous les avis sur Google', reviewsWrite:'Laisser un avis',
@@ -655,6 +678,7 @@ const AV = (function () {
       guideAll:'Voir tous les guides →',
       skipLink:'Aller au contenu', navAria:'Navigation principale',
       mapTitle:'Carte — Via Palma 22, San Pietro Vernotico (Salento)',
+      mapNote:'La carte est fournie par Google : en la chargeant, Google peut déposer des cookies et recevoir votre adresse IP.', mapLoad:'Afficher la carte', mapOpen:'Ouvrir dans Google Maps',
       waText:'Bonjour ! Je voudrais des informations sur L\'altra Volta (disponibilité et tarifs).'
     }
   };
@@ -789,6 +813,19 @@ const AV = (function () {
     if (mainNav && t.navAria) mainNav.setAttribute('aria-label', t.navAria);
     const mapIf = document.querySelector('#dintorni iframe');
     if (mapIf && t.mapTitle) mapIf.setAttribute('title', t.mapTitle);
+    const mapBtn = document.getElementById('av-map-load');
+    if (mapBtn && !mapBtn.dataset.bound) {
+      mapBtn.dataset.bound = '1';
+      mapBtn.addEventListener('click', () => {
+        const ifr = document.querySelector('#dintorni iframe[data-src]');
+        const ph = document.getElementById('av-map-ph');
+        if (!ifr) return;
+        ifr.src = ifr.getAttribute('data-src');
+        ifr.hidden = false;
+        if (ph && ph.parentNode) ph.parentNode.removeChild(ph);
+        try { ifr.focus(); } catch (e) {}
+      });
+    }
     const trigger = document.getElementById('av-lang-current');
     if (trigger) trigger.textContent = lang.toUpperCase();
     document.querySelectorAll('.av-lang-opt').forEach(btn => {
@@ -890,12 +927,19 @@ const AV = (function () {
 
   const LANGS = ['it', 'en', 'de', 'fr'];
 
+  /* Ogni lingua ha la sua pagina statica (/, /en/, /de/, /fr/), generata da
+     scripts/build-lang.mjs: la lingua della pagina e' scritta in <html data-page-lang>. */
+  const PAGE_LANG = (LANGS.indexOf(document.documentElement.getAttribute('data-page-lang')) !== -1)
+    ? document.documentElement.getAttribute('data-page-lang') : 'it';
+  function langUrl(l) { return (l === 'it' ? '/' : '/' + l + '/') + (location.hash || ''); }
+
   function setLang(l) {
     if (LANGS.indexOf(l) === -1) return;
-    lang = l;
     try { localStorage.setItem('av-lang', l); } catch (e) {}
-    renderAll();
     closeLangMenu();
+    if (l !== PAGE_LANG && location.protocol !== 'file:') { location.href = langUrl(l); return; }
+    lang = l;
+    renderAll();
   }
 
   function detectLang() {
@@ -909,7 +953,14 @@ const AV = (function () {
   function init() {
     let saved = null;
     try { saved = localStorage.getItem('av-lang'); } catch (e) {}
-    lang = (LANGS.indexOf(saved) !== -1) ? saved : detectLang();
+    /* Solo chi ha gia' scelto una lingua viene riportato alla sua pagina, e solo dalla home
+       italiana: niente redirect automatici per lingua del browser (li vedrebbe anche Google). */
+    if (PAGE_LANG === 'it' && saved && saved !== 'it' && LANGS.indexOf(saved) !== -1
+        && location.pathname === '/' && location.protocol !== 'file:') {
+      location.replace(langUrl(saved)); return;
+    }
+    lang = PAGE_LANG;
+    if (location.protocol === 'file:' && LANGS.indexOf(saved) !== -1) lang = saved; // anteprima locale senza server
     renderAll();
     initLangMenu();
     loadGoogleReviews();
@@ -1115,6 +1166,13 @@ const AV = (function () {
     const gal = Array.prototype.slice.call(document.querySelectorAll('#galleria .av-gal-item img'));
     items = gal.map(im=>({ src:im.getAttribute('src'), alt:im.getAttribute('alt')||'', el:im }));
     gal.forEach((im,i)=>{ im.addEventListener('click', ()=>openAt(i, im)); });
+    // accessibilita': foto apribili anche da tastiera (Invio / Spazio)
+    function kb(im, fn){
+      im.setAttribute('tabindex','0'); im.setAttribute('role','button');
+      im.style.cursor='zoom-in';
+      im.addEventListener('keydown', e=>{ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); fn(); } });
+    }
+    gal.forEach((im,i)=>{ kb(im, ()=>openAt(i, im)); });
     const extras=[];
     const hero=document.querySelector('.av-hero img'); if(hero) extras.push(hero);
     const volta=document.querySelector('#volta img[src*="photos/"]'); if(volta) extras.push(volta);
@@ -1125,6 +1183,7 @@ const AV = (function () {
         if(i<0){ items.push({src:src, alt:im.getAttribute('alt')||'', el:im}); i=items.length-1; }
         openAt(i, im);
       });
+      kb(im, ()=>im.click());
     });
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', bind); else bind();

@@ -11,11 +11,12 @@ Il file `CNAME` nel repo contiene il dominio.
 
 ```
 laltravolta/
-├── index.html         ← il sito principale, singola pagina bilingue IT/EN
+├── index.html         ← il sito principale (italiano); da qui si generano /en/, /de/, /fr/
 ├── 404.html           ← pagina di errore
 ├── CNAME              ← dominio custom per GitHub Pages (www.laltravolta.it)
 ├── robots.txt         ← per i motori di ricerca
-├── sitemap.xml        ← mappa del sito (8 URL: home + hub guide + 6 guide)
+├── sitemap.xml        ← mappa del sito (home IT/EN/DE/FR + guide IT/DE/FR)
+├── privacy/           ← informativa privacy e cookie
 ├── guide/             ← hub (index.html) + 6 guide SEO, una per cartella
 │   ├── adriatico-o-ionio-salento/
 │   ├── spiagge-vicino-san-pietro-vernotico/
@@ -68,15 +69,23 @@ e poi visitare `http://localhost:8000/`. (Per mappa e font serve la connessione 
 
 ## Note tecniche
 
-- `index.html` è una singola pagina **bilingue IT/EN**: lingua predefinita italiano,
-  pulsante IT/EN in alto a destra (la scelta viene ricordata).
+- `index.html` è la home **italiana**. Le home `/en/`, `/de/`, `/fr/` sono generate da
+  `scripts/build-lang.mjs` (testi presi dall'oggetto `COPY` di `index.html`) durante il deploy:
+  non sono nel repository. Per vederle in locale: `node scripts/build-lang.mjs`.
+  Il selettore lingua porta alla pagina della lingua scelta e la ricorda.
 - Le guide sono pagine statiche autonome, ognuna con propri meta SEO,
   dati strutturati e breadcrumb.
 - Palette: sabbia `#F5EEE0`, oliva `#8A7A3F` (nelle guide il testo oliva usa la
   variante più scura `#6E6132` per il contrasto), testo scuro `#2A2417`.
-- Font: **Cormorant Garamond** e **Jost** via Google Fonts.
+- Font: **Cormorant Garamond** e **Jost**, ospitati in locale in `assets/fonts/` (niente richieste a Google).
   Il wordmark del logo è un SVG pre-renderizzato, quindi non richiede font dedicati.
 - Tutti gli URL canonici puntano a `https://www.laltravolta.it/` e sono allineati
   in `index.html`, `robots.txt` e `sitemap.xml`.
 
 Realizzato a partire dal design Claude (claude.ai/design).
+
+## Note legali
+
+- **CIN IT074016C200128295** esposto nel footer di tutte le pagine e nei dati strutturati.
+- Informativa in `privacy/index.html`. La mappa Google si carica solo dopo il clic su "Mostra la mappa".
+- Il deploy pubblica la cartella `_site/` (tutto tranne `.github/`, `scripts/` e questo README).
