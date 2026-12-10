@@ -2,8 +2,10 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Que manger dans le Salento : plats, desserts et vins · L'altra Volta</title>
+<title>Que manger dans le Salento : plats et vins · L'altra Volta</title>
 <meta name="description" content="Pasticciotto, rustico leccese, orecchiette et puccia : que manger dans le Salento, avec les vins Negroamaro et Primitivo et des caves à 8 minutes de la maison.">
 <link rel="canonical" href="https://www.laltravolta.it/fr/guide/cosa-mangiare-salento/">
 <link rel="alternate" hreflang="it" href="https://www.laltravolta.it/guide/cosa-mangiare-salento/">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"Article","headline":"Que manger dans le Salento : desserts, plats typiques et vins","description":"Le pasticciotto, le rustico leccese, les orecchiette et la puccia, les vins Negroamaro et Primitivo et les caves à proximité : le guide gastronomique du Salento.","image":"https://www.laltravolta.it/photos/guide-cibo.jpg","inLanguage":"fr","author":{"@type":"Organization","name":"L'altra Volta"},"datePublished":"2026-07-01","dateModified":"2026-07-02","isPartOf":{"@type":"WebSite","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"publisher":{"@type":"Organization","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"mainEntityOfPage":"https://www.laltravolta.it/fr/guide/cosa-mangiare-salento/" }
@@ -69,14 +73,14 @@
 <body>
 <script>try{localStorage.setItem('av-lang','fr')}catch(e){}</script>
 <a class="skip" href="#main">Aller au contenu</a>
-<header class="g"><div class="wrap"><a href="/fr/" aria-label="L'altra Volta — accueil"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a><a class="home" href="/fr/">← Retour à la maison</a></div></header>
+<header class="g"><div class="wrap"><a href="/fr/" aria-label="L'altra Volta — accueil"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a><a class="home" href="/fr/">← Retour à la maison</a></div></header>
 <main class="wrap" id="main">
   <article>
     <nav class="crumb" aria-label="breadcrumb"><a href="/fr/">L'altra Volta</a> › <a href="/fr/guide/">Guides</a> › Que manger</nav>
     <div class="eyebrow">Guide · Goût</div>
     <h1>Que manger dans le Salento : desserts, plats typiques et vins</h1>
     <p class="lead">Le Salento se raconte aussi à table. Entre un dessert du petit-déjeuner devenu un rituel et les vins rouges les plus célèbres des Pouilles, voici ce qu'il faut goûter pendant les vacances — avec une cuisine équipée à la maison et des boulangeries et des caves à deux pas.</p>
-    <img class="hero-img" src="/photos/guide-cibo.webp" width="1200" height="537" decoding="async" alt="Pasticciotto leccese, le dessert en pâte sablée fourré à la crème typique du Salento">
+    <img class="hero-img" src="/photos/guide-cibo.webp" srcset="/photos/guide-cibo-800.webp 800w, /photos/guide-cibo.webp 1200w" sizes="(max-width:760px) 100vw, 712px" width="1200" height="537" decoding="async" alt="Pasticciotto leccese, le dessert en pâte sablée fourré à la crème typique du Salento">
     <p class="cap">Le pasticciotto leccese : le petit-déjeuner salentin par excellence. <span>· Photo : Renano / <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener nofollow" style="color:inherit">CC BY-SA 3.0</a> · Wikimedia Commons</span></p>
 
     <h2>Les desserts : le pasticciotto (et pas seulement)</h2>

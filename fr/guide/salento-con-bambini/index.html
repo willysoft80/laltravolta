@@ -2,9 +2,11 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le Salento en famille : vacances avec enfants · L'altra Volta</title>
-<meta name="description" content="Le Salento en famille : plages peu profondes, Carrisiland à ~12 minutes et une maison avec jardin privé à San Pietro Vernotico. Le guide des vacances en famille.">
+<meta name="description" content="Le Salento en famille : plages peu profondes, Carrisiland à ~12 minutes et une maison avec jardin privé à San Pietro Vernotico.">
 <link rel="canonical" href="https://www.laltravolta.it/fr/guide/salento-con-bambini/">
 <link rel="alternate" hreflang="it" href="https://www.laltravolta.it/guide/salento-con-bambini/">
 <link rel="alternate" hreflang="en" href="https://www.laltravolta.it/en/guide/salento-con-bambini/">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"Article","headline":"Le Salento en famille : les vacances commencent ici","description":"Plages de sable aux fonds peu profonds, Carrisiland à ~12 minutes et une maison avec jardin : le guide des vacances en famille dans le Salento.","image":"https://www.laltravolta.it/photos/guide-porto-cesareo.jpg","author":{"@type":"Organization","name":"L'altra Volta"},"datePublished":"2026-07-01","dateModified":"2026-07-02","inLanguage":"fr","isPartOf":{"@type":"WebSite","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"publisher":{"@type":"Organization","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"mainEntityOfPage":"https://www.laltravolta.it/fr/guide/salento-con-bambini/" }
@@ -69,14 +73,14 @@
 <body>
 <script>try{localStorage.setItem('av-lang','fr')}catch(e){}</script>
 <a class="skip" href="#main">Aller au contenu</a>
-<header class="g"><div class="wrap"><a href="/fr/" aria-label="L'altra Volta — accueil"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a><a class="home" href="/fr/">← Retour à la maison</a></div></header>
+<header class="g"><div class="wrap"><a href="/fr/" aria-label="L'altra Volta — accueil"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a><a class="home" href="/fr/">← Retour à la maison</a></div></header>
 <main id="main" class="wrap">
   <article>
     <nav class="crumb" aria-label="breadcrumb"><a href="/fr/">L'altra Volta</a> › <a href="/fr/guide/">Guides</a> › Le Salento en famille</nav>
     <div class="eyebrow">Guide · Familles</div>
     <h1>Le Salento en famille : les vacances commencent ici</h1>
     <p class="lead">Des plages de sable aux fonds peu profonds, un parc aquatique à douze minutes et une maison avec jardin privé où les enfants peuvent courir : San Pietro Vernotico est une base confortable et sûre pour des vacances en famille.</p>
-    <img class="hero-img" src="/photos/guide-porto-cesareo.jpg" alt="La baie turquoise aux eaux peu profondes de Porto Cesareo vue d'en haut, avec la tour côtière" width="1200" height="537" decoding="async">
+    <img class="hero-img" src="/photos/guide-porto-cesareo.jpg" srcset="/photos/guide-porto-cesareo-800.webp 800w, /photos/guide-porto-cesareo.jpg 1200w" sizes="(max-width:760px) 100vw, 712px" alt="La baie turquoise aux eaux peu profondes de Porto Cesareo vue d'en haut, avec la tour côtière" width="1200" height="537" decoding="async">
     <p class="cap">Porto Cesareo vue d'en haut : fonds peu profonds et sable, une mer à la mesure des enfants. <span>· Photo : Paolo Damiano Dolce / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow" style="color:inherit">CC BY-SA 4.0</a> · Wikimedia Commons</span></p>
 
     <h2>Des plages à la mesure des enfants</h2>

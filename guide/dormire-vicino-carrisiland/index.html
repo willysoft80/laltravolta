@@ -2,6 +2,8 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carrisiland: come arrivare e dove dormire · L'altra Volta</title>
 <meta name="description" content="Dormire a ~12 minuti da Carrisiland (Cellino San Marco): come arrivare, stagione e orari del parco acquatico. L'altra Volta è la base per famiglie nel Salento.">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 {
@@ -98,7 +102,7 @@
 <a class="skip" href="#main">Salta al contenuto</a>
 <header class="g">
   <div class="wrap">
-    <a href="/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a>
+    <a href="/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a>
     <a class="home" href="/">← Torna alla casa</a>
   </div>
 </header>
@@ -109,7 +113,7 @@
     <div class="eyebrow">Guida · Famiglie</div>
     <h1>Carrisiland: come arrivare, orari e dove dormire a ~12 minuti</h1>
     <p class="lead">Se stai organizzando una giornata al parco acquatico <strong>Carrisiland</strong>, la posizione conta: L'altra Volta è a <strong>~12 minuti in auto</strong>: una base comoda per la giornata al parco. Ecco tutto quello che serve sapere.</p>
-    <img class="hero-img" src="/photos/guide-carrisiland.jpg" width="960" height="430" decoding="async" alt="Le piscine tra le rocce e gli scivoli colorati del parco acquatico Carrisiland a Cellino San Marco">
+    <img class="hero-img" src="/photos/guide-carrisiland.jpg" srcset="/photos/guide-carrisiland-800.webp 800w, /photos/guide-carrisiland.jpg 960w" sizes="(max-width:760px) 100vw, 712px" width="960" height="430" decoding="async" alt="Le piscine tra le rocce e gli scivoli colorati del parco acquatico Carrisiland a Cellino San Marco">
     <p class="cap">Carrisiland: piscine e scivoli del parco acquatico, a ~12 minuti da casa. <span>· Foto: Alessandro Balestra / <a href="https://commons.wikimedia.org/wiki/File:Parco_Carrisiland.jpg" target="_blank" rel="noopener nofollow" style="color:inherit">Pubblico dominio</a> · Wikimedia Commons</span></p>
 
     <h2>Cos'è Carrisiland</h2>

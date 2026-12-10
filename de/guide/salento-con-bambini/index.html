@@ -2,9 +2,11 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Salento mit Kindern: Familienurlaub · L'altra Volta</title>
-<meta name="description" content="Salento mit Kindern: Strände mit flachem Wasser, Carrisiland in ~12 Minuten und ein Ferienhaus mit privatem Garten in San Pietro Vernotico. Der Familienurlaub-Guide.">
+<meta name="description" content="Salento mit Kindern: Strände mit flachem Wasser, Carrisiland in ~12 Minuten und ein Ferienhaus mit privatem Garten in San Pietro Vernotico.">
 <link rel="canonical" href="https://www.laltravolta.it/de/guide/salento-con-bambini/">
 <link rel="alternate" hreflang="it" href="https://www.laltravolta.it/guide/salento-con-bambini/">
 <link rel="alternate" hreflang="en" href="https://www.laltravolta.it/en/guide/salento-con-bambini/">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"Article","headline":"Salento mit Kindern: Der Familienurlaub beginnt hier","description":"Strände mit flachem Wasser, Carrisiland in ~12 Minuten und ein Haus mit Garten: der Guide für den Familienurlaub im Salento.","image":"https://www.laltravolta.it/photos/guide-porto-cesareo.jpg","author":{"@type":"Organization","name":"L'altra Volta"},"datePublished":"2026-07-01","dateModified":"2026-07-02","inLanguage":"de","isPartOf":{"@type":"WebSite","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"publisher":{"@type":"Organization","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"mainEntityOfPage":"https://www.laltravolta.it/de/guide/salento-con-bambini/" }
@@ -69,14 +73,14 @@
 <body>
 <script>try{localStorage.setItem('av-lang','de')}catch(e){}</script>
 <a class="skip" href="#main">Zum Inhalt springen</a>
-<header class="g"><div class="wrap"><a href="/de/" aria-label="L'altra Volta — Startseite"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a><a class="home" href="/de/">← Zurück zum Haus</a></div></header>
+<header class="g"><div class="wrap"><a href="/de/" aria-label="L'altra Volta — Startseite"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a><a class="home" href="/de/">← Zurück zum Haus</a></div></header>
 <main id="main" class="wrap">
   <article>
     <nav class="crumb" aria-label="breadcrumb"><a href="/de/">L'altra Volta</a> › <a href="/de/guide/">Guides</a> › Salento mit Kindern</nav>
     <div class="eyebrow">Guide · Familien</div>
     <h1>Salento mit Kindern: Der Familienurlaub beginnt hier</h1>
     <p class="lead">Sandstrände mit flachem Wasser, ein Wasserpark in zwölf Minuten Entfernung und ein Haus mit privatem Garten, in dem Kinder herumtoben können: San Pietro Vernotico ist eine bequeme und sichere Basis für einen Familienurlaub.</p>
-    <img class="hero-img" src="/photos/guide-porto-cesareo.jpg" alt="Die türkisfarbene Flachwasserbucht von Porto Cesareo aus der Vogelperspektive, mit dem Küstenturm" width="1200" height="537" decoding="async">
+    <img class="hero-img" src="/photos/guide-porto-cesareo.jpg" srcset="/photos/guide-porto-cesareo-800.webp 800w, /photos/guide-porto-cesareo.jpg 1200w" sizes="(max-width:760px) 100vw, 712px" alt="Die türkisfarbene Flachwasserbucht von Porto Cesareo aus der Vogelperspektive, mit dem Küstenturm" width="1200" height="537" decoding="async">
     <p class="cap">Porto Cesareo aus der Vogelperspektive: flaches Wasser und Sand, ein Meer wie gemacht für Kinder. <span>· Foto: Paolo Damiano Dolce / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow" style="color:inherit">CC BY-SA 4.0</a> · Wikimedia Commons</span></p>
 
     <h2>Strände für Kinder</h2>

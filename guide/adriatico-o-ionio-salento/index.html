@@ -2,6 +2,8 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Adriatico o Ionio nel Salento? Due mari vicini · L'altra Volta</title>
 <meta name="description" content="Da San Pietro Vernotico (Salento) hai due mari: Adriatico a ~13 min, Ionio (Porto Cesareo) a ~35. Scegli la spiaggia in base al vento da L'altra Volta.">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 {
@@ -98,7 +102,7 @@
 <a class="skip" href="#main">Salta al contenuto</a>
 <header class="g">
   <div class="wrap">
-    <a href="/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a>
+    <a href="/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a>
     <a class="home" href="/">← Torna alla casa</a>
   </div>
 </header>
@@ -109,7 +113,7 @@
     <div class="eyebrow">Guida · Salento</div>
     <h1>Mare Adriatico o Ionio? Nel Salento, da noi, non devi scegliere</h1>
     <p class="lead">È la domanda che si fa chiunque prepari una vacanza nel Salento. La bellezza di una base come L'altra Volta, a San Pietro Vernotico, è che hai <strong>entrambi i mari a portata di mano</strong>: l'Adriatico a ~13 minuti, lo Ionio a ~35. La spiaggia la scegli la mattina.</p>
-    <img class="hero-img" src="/photos/guide-mare-ionio.webp" alt="Il mare turchese dello Ionio a Torre Lapillo, Salento" width="1200" height="537" decoding="async">
+    <img class="hero-img" src="/photos/guide-mare-ionio.webp" srcset="/photos/guide-mare-ionio-800.webp 800w, /photos/guide-mare-ionio.webp 1200w" sizes="(max-width:760px) 100vw, 712px" alt="Il mare turchese dello Ionio a Torre Lapillo, Salento" width="1200" height="537" decoding="async">
     <p class="cap">Lo Ionio turchese di Torre Lapillo, a ~40 minuti da casa. <span>· Foto: Yellow.Cat / <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener nofollow" style="color:inherit">CC BY 2.0</a> · Wikimedia Commons</span></p>
 
     <h2>L'Adriatico, a ~13 minuti</h2>

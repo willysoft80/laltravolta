@@ -2,9 +2,11 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plages près de San Pietro Vernotico · L'altra Volta</title>
-<meta name="description" content="Plages près de San Pietro Vernotico : Campo di Mare à ~13 min sur l'Adriatique, Porto Cesareo à ~35 et Punta Prosciutto à ~40 sur la mer Ionienne. Idéal en famille.">
+<meta name="description" content="Plages près de San Pietro Vernotico : Campo di Mare à ~13 min sur l'Adriatique, Porto Cesareo à ~35 et Punta Prosciutto à ~40 sur la mer Ionienne.">
 <link rel="canonical" href="https://www.laltravolta.it/fr/guide/spiagge-vicino-san-pietro-vernotico/">
 <link rel="alternate" hreflang="it" href="https://www.laltravolta.it/guide/spiagge-vicino-san-pietro-vernotico/">
 <link rel="alternate" hreflang="en" href="https://www.laltravolta.it/en/guide/spiagge-vicino-san-pietro-vernotico/">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"Article","headline":"Les plages les plus proches de San Pietro Vernotico","description":"Les plages les plus proches de San Pietro Vernotico sur l'Adriatique et la mer Ionienne, avec les distances réelles.","image":"https://www.laltravolta.it/photos/guide-campo-di-mare.jpg","inLanguage":"fr","author":{"@type":"Organization","name":"L'altra Volta"},"datePublished":"2026-07-01","dateModified":"2026-07-02","isPartOf":{"@type":"WebSite","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"publisher":{"@type":"Organization","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"mainEntityOfPage":"https://www.laltravolta.it/fr/guide/spiagge-vicino-san-pietro-vernotico/" }
@@ -69,14 +73,14 @@
 <body>
 <script>try{localStorage.setItem('av-lang','fr')}catch(e){}</script>
 <a class="skip" href="#main">Aller au contenu</a>
-<header class="g"><div class="wrap"><a href="/fr/" aria-label="L'altra Volta — accueil"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a><a class="home" href="/fr/">← Retour à la maison</a></div></header>
+<header class="g"><div class="wrap"><a href="/fr/" aria-label="L'altra Volta — accueil"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a><a class="home" href="/fr/">← Retour à la maison</a></div></header>
 <main class="wrap" id="main">
   <article>
     <nav class="crumb" aria-label="breadcrumb"><a href="/fr/">L'altra Volta</a> › <a href="/fr/guide/">Guides</a> › Plages à proximité</nav>
     <div class="eyebrow">Guide · Mer</div>
     <h1>Les plages les plus proches de San Pietro Vernotico</h1>
     <p class="lead">Depuis L'altra Volta, vous avez la mer à portée de main sur <strong>les deux côtes</strong> : l'Adriatique en une dizaine de minutes, la mer Ionienne aux plages blanches en un peu plus d'une demi-heure. Voici les plus belles, avec les distances réelles.</p>
-    <img class="hero-img" src="/photos/guide-campo-di-mare.jpg" alt="La digue brise-lames et la mer turquoise de Campo di Mare, la plage la plus proche" width="1200" height="537" decoding="async">
+    <img class="hero-img" src="/photos/guide-campo-di-mare.jpg" srcset="/photos/guide-campo-di-mare-800.webp 800w, /photos/guide-campo-di-mare.jpg 1200w" sizes="(max-width:760px) 100vw, 712px" alt="La digue brise-lames et la mer turquoise de Campo di Mare, la plage la plus proche" width="1200" height="537" decoding="async">
     <p class="cap">Campo di Mare : la mer à deux pas de la maison, à ~13 min. <span>· Photo : Alessandra Cesano / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow" style="color:inherit">CC BY-SA 4.0</a> · Wikimedia Commons</span></p>
 
     <h2>Sur l'Adriatique (~13–40 min) : sable et fonds peu profonds</h2>

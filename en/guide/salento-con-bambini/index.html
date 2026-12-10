@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Salento with kids: where to go as a family · L'altra Volta</title>
 <meta name="description" content="Salento with kids: shallow sandy beaches, Carrisiland ~12 minutes away and a home with a private garden in San Pietro Vernotico. A family holiday guide.">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 {
@@ -116,14 +120,14 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="g"><div class="wrap"><a href="/en/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a><a class="home" href="/en/">← Back to the house</a></div></header>
+<header class="g"><div class="wrap"><a href="/en/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a><a class="home" href="/en/">← Back to the house</a></div></header>
 <main id="main" class="wrap">
   <article>
     <nav class="crumb" aria-label="breadcrumb"><a href="/en/">L'altra Volta</a> › <a href="/en/guide/">Guides</a> › Salento with kids</nav>
     <div class="eyebrow">Guide · Families</div>
     <h1>Salento with kids: your family holiday starts here</h1>
     <p class="lead">Sandy beaches with shallow water, a water park twelve minutes away and a home with a private garden where children can run around: San Pietro Vernotico is a convenient, safe base for a family holiday.</p>
-    <img class="hero-img" src="/photos/guide-porto-cesareo.jpg" alt="Aerial view of the shallow turquoise bay of Porto Cesareo, with the coastal tower" width="1200" height="537" decoding="async">
+    <img class="hero-img" src="/photos/guide-porto-cesareo.jpg" srcset="/photos/guide-porto-cesareo-800.webp 800w, /photos/guide-porto-cesareo.jpg 1200w" sizes="(max-width:760px) 100vw, 712px" alt="Aerial view of the shallow turquoise bay of Porto Cesareo, with the coastal tower" width="1200" height="537" decoding="async">
     <p class="cap">Porto Cesareo from above: shallow water and sand, a sea made for children. <span>· Photo: Paolo Damiano Dolce / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow" style="color:inherit">CC BY-SA 4.0</a> · Wikimedia Commons</span></p>
 
     <h2>Child-friendly beaches</h2>

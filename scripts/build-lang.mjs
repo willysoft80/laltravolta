@@ -40,8 +40,8 @@ const META = {
   },
   fr: {
     locale: 'fr_FR',
-    title: "L'altra Volta · Maison de vacances à San Pietro Vernotico, Salento",
-    desc: 'Maison de vacances avec voûte étoilée en pierre à San Pietro Vernotico, dans le Salento : jardin privé, 4 couchages, deux mers à quelques minutes. Réservation sur WhatsApp.',
+    title: "L'altra Volta · Maison de vacances, San Pietro Vernotico, Salento",
+    desc: 'Maison de vacances avec voûte étoilée en pierre à San Pietro Vernotico (Salento) : jardin privé, 4 couchages, deux mers à quelques minutes.',
     ogTitle: "L'altra Volta · Maison de vacances dans le Salento",
     ogDesc: 'Appartement avec voûte étoilée en pierre à San Pietro Vernotico, à quelques minutes de la mer du Salento. Jardin privé, 4 couchages.',
     imgAlt: "L'altra Volta · maison de vacances dans le Salento : séjour avec voûte étoilée en pierre",
@@ -112,7 +112,7 @@ for (const [l, m] of Object.entries(META)) {
 
   // Percorsi relativi -> assoluti (la pagina vive in /xx/)
   h = h.replace(/(\s(?:src|href)=")(assets|photos)\//g, '$1/$2/');
-  h = h.replace(/(\ssrcset=")([^"]*)"/g, (s0, p1, list) => p1 + list.replace(/(^|,\s*)(photos)\//g, '$1/$2/') + '"');
+  h = h.replace(/(\ssrcset=")([^"]*)"/g, (s0, p1, list) => p1 + list.replace(/(^|,\s*)(assets|photos)\//g, '$1/$2/') + '"');
 
   // Link alle guide nella lingua della pagina (anche senza JavaScript)
   h = h.split('href="/guide/').join(`href="/${l}/guide/`);
@@ -124,7 +124,8 @@ for (const [l, m] of Object.entries(META)) {
   // Testi alternativi e piccoli testi fuori da COPY
   for (const [it, tr] of Object.entries(ALT)) h = h.split(`alt="${attr(it)}"`).join(`alt="${attr(tr[l])}"`).split(`alt="${it}"`).join(`alt="${attr(tr[l])}"`);
   h = h.replace('<div class="ai-sub">CASA VACANZE</div>', `<div class="ai-sub">${esc(m.intro)}</div>`);
-  h = h.replace('aria-label="Lingua"', `aria-label="${attr(m.langLabel)}"`);
+  h = h.replace('aria-label="IT · Lingua"', `aria-label="${l.toUpperCase()} · ${attr(m.langLabel)}"`);
+  h = h.replace('<span id="av-lang-current">IT</span>', `<span id="av-lang-current">${l.toUpperCase()}</span>`);
   h = h.replace('aria-label="Scegli la lingua"', `aria-label="${attr(m.langMenu)}"`);
   h = h.replace('aria-label="Contatti rapidi"', `aria-label="${attr(m.quick)}"`);
   h = h.replace(`title="${COPY.it.mapTitle}"`, `title="${attr(COPY[l].mapTitle)}"`);
