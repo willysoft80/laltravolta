@@ -2,6 +2,8 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pagina non trovata · L'altra Volta</title>
 <meta name="robots" content="noindex">
@@ -14,6 +16,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&amp;family=Jost:wght@300;400&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&amp;family=Jost:wght@300;400&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
   html,body{height:100%}
@@ -22,6 +26,8 @@
   p{color:#6E6552;font-weight:300;margin:0 0 30px}
   a{display:inline-block;text-decoration:none;background:#6E6132;color:#F5EEE0;font-size:13px;letter-spacing:.10em;text-transform:uppercase;padding:14px 28px;border-radius:1px}
   img{width:60px;height:60px;object-fit:contain;margin-bottom:24px}
+  .legal{margin:36px 0 0;font-size:12px;color:#6E6552;letter-spacing:.04em}
+  .legal a{display:inline;background:none;color:#6E6132;padding:0;font-size:12px;text-transform:none;letter-spacing:.04em;text-decoration:underline}
   .skip{position:absolute;left:-9999px;top:0;background:#2A2417;color:#F5EEE0;padding:10px 16px;z-index:99;text-decoration:none}.skip:focus{left:0}
 </style>
 </head>
@@ -32,6 +38,7 @@
     <h1>404</h1>
     <p>La pagina che cercavi non esiste &middot; This page doesn't exist.</p>
     <a href="/">Torna alla home</a>
+    <p class="legal">CIN IT074016C200128295 · <a href="/privacy/">Privacy</a></p>
   </main>
 </body>
 </html>

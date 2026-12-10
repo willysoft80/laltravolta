@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beaches near San Pietro Vernotico · L'altra Volta</title>
 <meta name="description" content="Beaches near San Pietro Vernotico: Campo di Mare ~13 min away on the Adriatic, Porto Cesareo ~35 and Punta Prosciutto ~40 on the Ionian. Family-friendly.">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 {
@@ -116,14 +120,14 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="g"><div class="wrap"><a href="/en/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a><a class="home" href="/en/">← Back to the house</a></div></header>
+<header class="g"><div class="wrap"><a href="/en/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a><a class="home" href="/en/">← Back to the house</a></div></header>
 <main class="wrap" id="main">
   <article>
     <nav class="crumb" aria-label="breadcrumb"><a href="/en/">L'altra Volta</a> › <a href="/en/guide/">Guides</a> › Nearby beaches</nav>
     <div class="eyebrow">Guide · Sea</div>
     <h1>The nearest beaches to San Pietro Vernotico</h1>
     <p class="lead">From L'altra Volta the sea is within reach on <strong>both coasts</strong>: the Adriatic in about ten minutes, the white beaches of the Ionian in just over half an hour. Here are the best, with real driving times.</p>
-    <img class="hero-img" src="/photos/guide-campo-di-mare.jpg" alt="The breakwater and turquoise sea at Campo di Mare, the nearest beach" width="1200" height="537" decoding="async">
+    <img class="hero-img" src="/photos/guide-campo-di-mare.jpg" srcset="/photos/guide-campo-di-mare-800.webp 800w, /photos/guide-campo-di-mare.jpg 1200w" sizes="(max-width:760px) 100vw, 712px" alt="The breakwater and turquoise sea at Campo di Mare, the nearest beach" width="1200" height="537" decoding="async">
     <p class="cap">Campo di Mare: the local sea, ~13 minutes away. <span>· Photo: Alessandra Cesano / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow" style="color:inherit">CC BY-SA 4.0</a> · Wikimedia Commons</span></p>
 
     <h2>On the Adriatic (~13–40 min): sand and shallow water</h2>

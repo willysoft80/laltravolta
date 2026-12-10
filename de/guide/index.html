@@ -2,9 +2,11 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guides für das Salento und San Pietro Vernotico · L'altra Volta</title>
-<meta name="description" content="Guides für das Salento ab San Pietro Vernotico: Adria oder Ionisches Meer, nahegelegene Strände, Carrisiland, Sehenswertes und kulinarische Tipps. Von L'altra Volta.">
+<meta name="description" content="Guides für das Salento ab San Pietro Vernotico: Adria oder Ionisches Meer, Strände, Carrisiland, Sehenswertes und Kulinarik. Von L'altra Volta.">
 <link rel="canonical" href="https://www.laltravolta.it/de/guide/">
 <link rel="alternate" hreflang="it" href="https://www.laltravolta.it/guide/">
 <link rel="alternate" hreflang="en" href="https://www.laltravolta.it/en/guide/">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <style>
   :root{--sand:#F5EEE0;--olive:#6E6132;--dark:#2A2417;--soft:#6E6552}
@@ -81,7 +85,7 @@
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="g">
   <div class="wrap">
-    <a href="/de/" aria-label="L'altra Volta — Startseite"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a>
+    <a href="/de/" aria-label="L'altra Volta — Startseite"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a>
     <a class="home" href="/de/">← Zurück zum Haus</a>
   </div>
 </header>

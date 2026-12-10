@@ -2,6 +2,8 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Übernachten bei Carrisiland: Anfahrt und Infos · L'altra Volta</title>
 <meta name="description" content="Übernachten ~12 Minuten von Carrisiland (Cellino San Marco): Anfahrt, Saison und Öffnungszeiten des Wasserparks. Die Basis für Familien im Salento.">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 {
@@ -99,7 +103,7 @@
 <a class="skip" href="#main">Zum Inhalt springen</a>
 <header class="g">
   <div class="wrap">
-    <a href="/de/" aria-label="L'altra Volta — Startseite"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a>
+    <a href="/de/" aria-label="L'altra Volta — Startseite"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a>
     <a class="home" href="/de/">← Zurück zum Haus</a>
   </div>
 </header>
@@ -110,7 +114,7 @@
     <div class="eyebrow">Guide · Familien</div>
     <h1>Carrisiland: Anfahrt, Öffnungszeiten und Übernachtung in ~12 Minuten</h1>
     <p class="lead">Wenn Sie einen Tag im Wasserpark <strong>Carrisiland</strong> planen, zählt die Lage: L'altra Volta liegt <strong>~12 Min. mit dem Auto</strong> entfernt: eine bequeme Basis für den Tag im Park. Hier finden Sie alles Wichtige.</p>
-    <img class="hero-img" src="/photos/guide-carrisiland.jpg" width="960" height="430" decoding="async" alt="Die Pools zwischen Felsen und die bunten Rutschen des Wasserparks Carrisiland in Cellino San Marco">
+    <img class="hero-img" src="/photos/guide-carrisiland.jpg" srcset="/photos/guide-carrisiland-800.webp 800w, /photos/guide-carrisiland.jpg 960w" sizes="(max-width:760px) 100vw, 712px" width="960" height="430" decoding="async" alt="Die Pools zwischen Felsen und die bunten Rutschen des Wasserparks Carrisiland in Cellino San Marco">
     <p class="cap">Carrisiland: Pools und Rutschen des Wasserparks, ~12 Min. vom Haus entfernt. <span>· Foto: Alessandro Balestra / <a href="https://commons.wikimedia.org/wiki/File:Parco_Carrisiland.jpg" target="_blank" rel="noopener nofollow" style="color:inherit">Gemeinfrei</a> · Wikimedia Commons</span></p>
 
     <h2>Was ist Carrisiland</h2>

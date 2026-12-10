@@ -2,6 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Adriatique ou mer Ionienne dans le Salento ? · L'altra Volta</title>
 <meta name="description" content="Deux mers depuis San Pietro Vernotico (Salento) : l'Adriatique à ~13 min, la mer Ionienne (Porto Cesareo) à ~35. Choisissez la plage selon le vent.">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 {
@@ -99,7 +103,7 @@
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="g">
   <div class="wrap">
-    <a href="/fr/" aria-label="L'altra Volta — accueil"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a>
+    <a href="/fr/" aria-label="L'altra Volta — accueil"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a>
     <a class="home" href="/fr/">← Retour à la maison</a>
   </div>
 </header>
@@ -110,7 +114,7 @@
     <div class="eyebrow">Guide · Salento</div>
     <h1>Adriatique ou mer Ionienne ? Dans le Salento, chez nous, pas besoin de choisir</h1>
     <p class="lead">C'est la question que se pose quiconque prépare des vacances dans le Salento. La beauté d'une base comme L'altra Volta, à San Pietro Vernotico, c'est que vous avez <strong>les deux mers à portée de main</strong> : l'Adriatique à ~13 minutes, la mer Ionienne à ~35. Vous choisissez la plage le matin.</p>
-    <img class="hero-img" src="/photos/guide-mare-ionio.webp" alt="Les eaux turquoise de la mer Ionienne à Torre Lapillo, dans le Salento" width="1200" height="537" decoding="async">
+    <img class="hero-img" src="/photos/guide-mare-ionio.webp" srcset="/photos/guide-mare-ionio-800.webp 800w, /photos/guide-mare-ionio.webp 1200w" sizes="(max-width:760px) 100vw, 712px" alt="Les eaux turquoise de la mer Ionienne à Torre Lapillo, dans le Salento" width="1200" height="537" decoding="async">
     <p class="cap">La mer Ionienne turquoise de Torre Lapillo, à ~40 minutes de la maison. <span>· Photo : Yellow.Cat / <a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener nofollow" style="color:inherit">CC BY 2.0</a> · Wikimedia Commons</span></p>
 
     <h2>L'Adriatique, à ~13 minutes</h2>

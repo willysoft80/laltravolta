@@ -2,6 +2,8 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<!-- Sicurezza: il sito carica solo risorse proprie; unica eccezione la mappa Google (iframe, solo dopo il clic) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cosa vedere vicino a San Pietro Vernotico · L'altra Volta</title>
 <meta name="description" content="Lecce a 25 minuti, Brindisi, Ostuni, Otranto e Gallipoli: cosa vedere nei dintorni di San Pietro Vernotico, la guida di L'altra Volta per il Salento.">
@@ -30,6 +32,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&amp;family=Jost:wght@300;400;500&amp;display=swap"></noscript>
 -->
+<link rel="preload" href="/assets/fonts/CormorantGaramond-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Jost-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"Article","headline":"Cosa vedere vicino a San Pietro Vernotico","description":"Le mete d'arte del Salento raggiungibili da San Pietro Vernotico: Lecce, Brindisi, Ostuni, Otranto, Gallipoli.","image":"https://www.laltravolta.it/photos/guide-lecce-notte.jpg","inLanguage":"it","author":{"@type":"Organization","name":"L'altra Volta"},"datePublished":"2026-07-01","dateModified":"2026-07-02","isPartOf":{"@type":"WebSite","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"publisher":{"@type":"Organization","name":"L'altra Volta","url":"https://www.laltravolta.it/"},"mainEntityOfPage":"https://www.laltravolta.it/guide/cosa-vedere-dintorni-san-pietro-vernotico/" }
@@ -68,14 +72,14 @@
 </head>
 <body>
 <a class="skip" href="#main">Salta al contenuto</a>
-<header class="g"><div class="wrap"><a href="/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" alt="L'altra Volta"></a><a class="home" href="/">← Torna alla casa</a></div></header>
+<header class="g"><div class="wrap"><a href="/" aria-label="L'altra Volta — home"><img src="/assets/logo-word-olive.svg" width="765" height="153" alt="L'altra Volta"></a><a class="home" href="/">← Torna alla casa</a></div></header>
 <main class="wrap" id="main">
   <article>
     <nav class="crumb" aria-label="breadcrumb"><a href="/">L'altra Volta</a> › <a href="/guide/">Guide</a> › Cosa vedere nei dintorni</nav>
     <div class="eyebrow">Guida · Territorio</div>
     <h1>Cosa vedere vicino a San Pietro Vernotico</h1>
     <p class="lead">Posizione baricentrica significa una cosa sola: le mete più belle del Salento sono tutte a portata di gita in giornata. Ecco cosa raggiungi da L'altra Volta, con i tempi reali in auto.</p>
-    <img class="hero-img" src="/photos/guide-lecce-notte.webp" alt="Piazza del Duomo di Lecce illuminata di notte, barocco leccese" width="1200" height="537" decoding="async">
+    <img class="hero-img" src="/photos/guide-lecce-notte.webp" srcset="/photos/guide-lecce-notte-800.webp 800w, /photos/guide-lecce-notte.webp 1200w" sizes="(max-width:760px) 100vw, 712px" alt="Piazza del Duomo di Lecce illuminata di notte, barocco leccese" width="1200" height="537" decoding="async">
     <p class="cap">Lecce di notte: la quinta barocca di Piazza del Duomo, a ~25 minuti da casa. <span style="">· Foto: Benjamin Smith / <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener nofollow" style="color:inherit">CC BY-SA 4.0</a> · Wikimedia Commons</span></p>
 
     <h2>Lecce, la capitale del barocco (~25 min)</h2>
