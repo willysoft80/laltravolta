@@ -15,7 +15,7 @@ laltravolta/
 ├── 404.html           ← pagina di errore
 ├── CNAME              ← dominio custom per GitHub Pages (www.laltravolta.it)
 ├── robots.txt         ← per i motori di ricerca
-├── sitemap.xml        ← mappa del sito (home IT/EN/DE/FR + guide IT/DE/FR)
+├── sitemap.xml        ← mappa del sito (home e guide IT/EN/DE/FR)
 ├── privacy/           ← informativa privacy e cookie
 ├── en/guide/ de/guide/ fr/guide/ ← guide tradotte (stessi slug italiani)
 ├── guide/             ← hub (index.html) + 6 guide SEO, una per cartella
